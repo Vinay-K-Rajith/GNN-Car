@@ -1,0 +1,20 @@
+[train] device=cuda  epochs=80  seeds=[42, 43, 44]
+[done] B0_baseline      seed=42 ade5=1.3592 fde5=3.0802 ep=68 (97.9s) params=428,004
+[done] B0_baseline      seed=43 ade5=1.3546 fde5=3.0726 ep=73 (97.3s) params=428,004
+[done] B0_baseline      seed=44 ade5=1.3623 fde5=3.0667 ep=74 (97.2s) params=428,004
+[done] E1_attn          seed=42 ade5=1.3339 fde5=2.9981 ep=79 (101.8s) params=436,325
+[done] E1_attn          seed=43 ade5=1.3674 fde5=3.0481 ep=78 (101.6s) params=436,325
+[done] E1_attn          seed=44 ade5=1.3666 fde5=3.0760 ep=68 (101.5s) params=436,325
+[done] E2_gatv2         seed=42 ade5=1.3869 fde5=3.1230 ep=77 (104.6s) params=485,477
+[done] E2_gatv2         seed=43 ade5=1.3477 fde5=3.0406 ep=79 (104.2s) params=485,477
+[done] E2_gatv2         seed=44 ade5=1.3230 fde5=2.9628 ep=77 (104.5s) params=485,477
+[done] E3_clifford      seed=42 ade5=1.3089 fde5=2.9130 ep=76 (115.6s) params=633,957
+[done] E3_clifford      seed=43 ade5=1.3828 fde5=3.0843 ep=77 (115.4s) params=633,957
+[done] E3_clifford      seed=44 ade5=1.3091 fde5=2.8873 ep=78 (115.8s) params=633,957
+[done] E4_integrate     seed=42 ade5=2.3774 fde5=4.9405 ep=12 (34.8s) params=633,957
+[done] E4_integrate     seed=43 ade5=2.0213 fde5=4.4232 ep=4 (23.1s) params=633,957
+[done] E4_integrate     seed=44 ade5=2.1267 fde5=4.5267 ep=2 (20.2s) params=633,957
+[done] E5_multimodal    seed=42 ade5=0.6835 fde5=1.1195 ep=20 (46.9s) params=763,999
+[done] E5_multimodal    seed=43 ade5=0.6939 fde5=1.0983 ep=16 (40.9s) params=763,999
+[done] E5_multimodal    seed=44 ade5=0.6994 fde5=1.0808 ep=15 (39.7s) params=763,999
+[train] ALL DONE -> results.json

@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local editor/agent settings
+.claude/
+
+# Training artifacts and generated media
+results_a100/*.pt
+results_a100/*.png
+trajectories-*.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

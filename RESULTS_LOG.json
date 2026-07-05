@@ -1,0 +1,127 @@
+{
+  "project": {
+    "name": "GNN Trajectory Prediction",
+    "workspace": "d:\\GNN",
+    "dataset_original": "trajectories-0750am-0805am.txt",
+    "dataset_copy": "trajectories-0750am-0805am.copy.txt"
+  },
+  "research_assessment": {
+    "status": "partially_ready",
+    "summary": "The pipeline is technically trainable and the logging is structured, but the current numbers are smoke-test evidence rather than publication-grade results.",
+    "publication_readiness": {
+      "good_for_pipeline_validation": true,
+      "good_for_final_paper_claims": false,
+      "reason": [
+        "Only a smoke-test training run was completed locally.",
+        "Full multi-seed statistics are not yet produced.",
+        "Full baseline comparison tables are not yet produced.",
+        "Full multi-horizon evaluation on the complete notebook path is not yet executed end to end."
+      ]
+    }
+  },
+  "architecture_diagram": {
+    "type": "flow",
+    "title": "Clifford-aware GNN trajectory prediction pipeline",
+    "nodes": [
+      "NGSIM raw text file",
+      "Copy dataset for isolated training",
+      "Parse and clean rows",
+      "Feet-to-metre conversion",
+      "Kinematic feature construction",
+      "Feature normalization",
+      "Scene graph construction",
+      "History encoder (2-layer LSTM)",
+      "Clifford-aware social GNN (3 GAT layers)",
+      "Trajectory decoder",
+      "Multi-horizon evaluation (1s to 5s)",
+      "Results log"
+    ],
+    "edges": [
+      {"from": "NGSIM raw text file", "to": "Copy dataset for isolated training"},
+      {"from": "Copy dataset for isolated training", "to": "Parse and clean rows"},
+      {"from": "Parse and clean rows", "to": "Feet-to-metre conversion"},
+      {"from": "Feet-to-metre conversion", "to": "Kinematic feature construction"},
+      {"from": "Kinematic feature construction", "to": "Feature normalization"},
+      {"from": "Feature normalization", "to": "Scene graph construction"},
+      {"from": "Scene graph construction", "to": "History encoder (2-layer LSTM)"},
+      {"from": "History encoder (2-layer LSTM)", "to": "Clifford-aware social GNN (3 GAT layers)"},
+      {"from": "Clifford-aware social GNN (3 GAT layers)", "to": "Trajectory decoder"},
+      {"from": "Trajectory decoder", "to": "Multi-horizon evaluation (1s to 5s)"},
+      {"from": "Multi-horizon evaluation (1s to 5s)", "to": "Results log"}
+    ]
+  },
+  "dataset_metrics": {
+    "filtered_rows": 1179055,
+    "vehicles": 2169,
+    "frames": 9529,
+    "lane_change_share_percent": 27.66,
+    "median_lane_changes_among_changers": 2,
+    "mean_lane_changes_among_changers": 2.05,
+    "max_lane_changes": 13,
+    "single_lane_vehicle_share_percent": 72.34
+  },
+  "horizon_feasibility": [
+    {"horizon_s": 1.0, "feasible_anchors": 9520},
+    {"horizon_s": 2.0, "feasible_anchors": 9510},
+    {"horizon_s": 3.0, "feasible_anchors": 9500},
+    {"horizon_s": 4.0, "feasible_anchors": 9490},
+    {"horizon_s": 5.0, "feasible_anchors": 9480}
+  ],
+  "local_environment": {
+    "python": "3.13.13",
+    "torch": "2.8.0+cpu",
+    "torch_geometric": "2.8.0",
+    "gpu": null,
+    "note": "Local environment is CPU-only, but torch_geometric is installed and importable."
+  },
+  "smoke_test_training": {
+    "status": "completed",
+    "dataset_copy_used": true,
+    "scenes": 380,
+    "train_batches": 19,
+    "optimizer_steps_completed": 5,
+    "sample_loss": 5.797412872314453,
+    "duration_seconds": 88.02,
+    "note": "This is a short smoke test, not a full training run.",
+    "latest_repeat_run": {
+      "scenes": 380,
+      "train_batches": 19,
+      "optimizer_steps_completed": 5,
+      "sample_loss": 5.797412872314453,
+      "duration_seconds": 89.41,
+      "status": "repeated_successfully"
+    }
+  },
+  "notebook_validation": {
+    "syntax_only_validation": "passed",
+    "contains_clifford_block": true,
+    "contains_multi_horizon_settings": true,
+    "contains_dataset_copy_reference": true
+  },
+  "a100_activity": {
+    "host": "ssh.lightning.ai",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "driver": "570.148.08",
+    "verified_active_workload": true,
+    "sustained_benchmark_completed": true,
+    "utilization_peak_percent": 100,
+    "memory_used_mib": 4627,
+    "memory_total_mib": 40960,
+    "benchmark_steps_reached": 195,
+    "benchmark_status": "done",
+    "latest_probe": {
+      "status": "permission_denied_publickey",
+      "note": "A later utilization probe could not reconnect over SSH, but prior benchmark evidence already confirmed activity."
+    }
+  },
+  "recommendation": {
+    "paper_claim": "Treat the current run as a validated training and infrastructure smoke test.",
+    "next_steps": [
+      "Run full multi-seed training.",
+      "Log ADE/FDE at 1s, 2s, 3s, 4s, and 5s.",
+      "Add baseline comparison tables.",
+      "Add ablation tables and inference-speed reporting.",
+      "Export a publication-style appendix from the structured logs."
+    ]
+  }
+}
