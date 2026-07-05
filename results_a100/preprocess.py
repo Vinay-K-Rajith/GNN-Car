@@ -22,7 +22,7 @@ import torch
 DT = 0.1
 HISTORY_STEPS = 30
 FUTURE_STEPS = 50
-PROX_RADIUS = 50.0
+PROX_RADIUS = 50.0          # metres (overridable via --radius)
 MAX_NEIGHBORS = 8
 SUBSAMPLE = 5
 FEAT_COLS = ['x', 'y', 'vx', 'vy', 'ax', 'ay']
@@ -68,7 +68,7 @@ def load_clean(path):
     return raw
 
 
-def build(df, out_path):
+def build(df, out_path, radius=PROX_RADIUS):
     t0 = time.time()
     # z-score node features on the FULL set (matches notebook; stats saved)
     feat_mean = df[FEAT_COLS].mean().values.astype(np.float32)
@@ -138,7 +138,7 @@ def build(df, out_path):
         np.fill_diagonal(d, np.inf)
         src, dst, ea = [], [], []
         for i in range(N):
-            cand = np.where(d[i] < PROX_RADIUS)[0]
+            cand = np.where(d[i] < radius)[0]
             cand = cand[np.argsort(d[i, cand])][:MAX_NEIGHBORS]
             for j in cand:
                 src.append(i); dst.append(int(j))
@@ -152,6 +152,7 @@ def build(df, out_path):
             edge_index=torch.tensor([src, dst], dtype=torch.long),
             edge_attr=torch.tensor(np.array(ea), dtype=torch.float32),
             y=torch.tensor(np.array(tgts), dtype=torch.float32),
+            pos=torch.tensor(pos, dtype=torch.float32),   # abs current xy (metres)
         ))
     print(f'[build] valid scenes={len(scenes):,}  in {time.time()-t0:.1f}s', flush=True)
 
@@ -165,6 +166,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--data', required=True)
     ap.add_argument('--out', default='scenes.pt')
+    ap.add_argument('--radius', type=float, default=PROX_RADIUS)
     a = ap.parse_args()
     df = load_clean(a.data)
-    build(df, a.out)
+    build(df, a.out, radius=a.radius)

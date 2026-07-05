@@ -111,16 +111,16 @@ class CliffordEdgeLift(nn.Module):
 
 
 class SocialGNN(nn.Module):
-    def __init__(self, conv='gatv2', clifford=True):
+    def __init__(self, conv='gatv2', clifford=True, n_layers=3, heads=HEADS):
         super().__init__()
         Conv = GATv2Conv if conv == 'gatv2' else GATConv
         self.edge_enc = CliffordEdgeLift() if clifford else \
             nn.Sequential(nn.Linear(EDGE_IN, HID), nn.ReLU())
-        per = HID // HEADS
+        per = HID // heads
         self.convs = nn.ModuleList([
-            Conv(HID, per, heads=HEADS, concat=True, edge_dim=HID, dropout=0.1)
-            for _ in range(3)])
-        self.norms = nn.ModuleList([nn.LayerNorm(HID) for _ in range(3)])
+            Conv(HID, per, heads=heads, concat=True, edge_dim=HID, dropout=0.1)
+            for _ in range(n_layers)])
+        self.norms = nn.ModuleList([nn.LayerNorm(HID) for _ in range(n_layers)])
 
     def forward(self, h, ei, ea):
         if ea is None or ea.size(0) == 0:
@@ -150,10 +150,11 @@ class Decoder(nn.Module):
 
 
 class Net(nn.Module):
-    def __init__(self, enc='attn', conv='gatv2', clifford=True, K=1, integrate=False):
+    def __init__(self, enc='attn', conv='gatv2', clifford=True, K=1, integrate=False,
+                 n_layers=3, heads=HEADS):
         super().__init__()
         self.encoder = Encoder(enc)
-        self.gnn = SocialGNN(conv, clifford)
+        self.gnn = SocialGNN(conv, clifford, n_layers, heads)
         self.decoder = Decoder(K, integrate)
         for m in self.modules():
             if isinstance(m, nn.Linear):
@@ -189,20 +190,30 @@ def loss_fn(pred, logits, y):
 
 @torch.no_grad()
 def evaluate(model, loader, device):
+    """Returns per-horizon (minADE_K, minFDE_K, mpRMSE).
+    minADE/minFDE : min over the K hypotheses (multi-modal convention).
+    mpRMSE        : instantaneous RMSE at the horizon of the MOST-PROBABLE mode
+                    (K=1 for single-mode) — this is the number directly
+                    comparable to deterministic NGSIM baselines (CS-LSTM, GRIP++)."""
     model.eval()
-    tot = {h: [0.0, 0.0] for h in EVAL_STEPS}   # ade_sum, fde_sum weighted by N
+    tot = {h: [0.0, 0.0, 0.0] for h in EVAL_STEPS}   # ade_sum, fde_sum, sq_sum
     n = 0
     for b in loader:
         b = b.to(device)
-        pred, _ = model(b)                        # (N,K,FUT,2)
+        pred, logits = model(b)                   # (N,K,FUT,2)
         t = b.y.view(-1, FUT, 2).unsqueeze(1)     # (N,1,FUT,2)
         dist = torch.norm(pred - t, dim=-1)       # (N,K,FUT)
+        # most-probable mode index
+        mp = logits.argmax(1) if logits is not None else torch.zeros(
+            pred.size(0), dtype=torch.long, device=pred.device)
+        mp_dist = dist.gather(1, mp[:, None, None].expand(-1, 1, FUT)).squeeze(1)  # (N,FUT)
         bn = pred.size(0); n += bn
         for h in EVAL_STEPS:
-            ade = dist[:, :, :h].mean(-1).min(1)[0].sum().item()   # minADE_K
-            fde = dist[:, :, h - 1].min(1)[0].sum().item()         # minFDE_K
-            tot[h][0] += ade; tot[h][1] += fde
-    return {h: (tot[h][0] / n, tot[h][1] / n) for h in EVAL_STEPS}
+            tot[h][0] += dist[:, :, :h].mean(-1).min(1)[0].sum().item()   # minADE_K
+            tot[h][1] += dist[:, :, h - 1].min(1)[0].sum().item()         # minFDE_K
+            tot[h][2] += (mp_dist[:, h - 1] ** 2).sum().item()            # sq err @ h
+    return {h: (tot[h][0] / n, tot[h][1] / n, (tot[h][2] / n) ** 0.5)
+            for h in EVAL_STEPS}
 
 
 # --------------------------------------------------------------------------- #
@@ -217,7 +228,8 @@ def run(cfg, data_path, device):
     tr, va, _ = load_data(data_path, cfg['seed'])
     tl = DataLoader(tr, batch_size=cfg['bs'], shuffle=True)
     vl = DataLoader(va, batch_size=cfg['bs'], shuffle=False)
-    model = Net(cfg['enc'], cfg['conv'], cfg['clifford'], cfg['K'], cfg['integrate']).to(device)
+    model = Net(cfg['enc'], cfg['conv'], cfg['clifford'], cfg['K'], cfg['integrate'],
+                cfg.get('n_layers', 3), cfg.get('heads', HEADS)).to(device)
     nparam = sum(p.numel() for p in model.parameters())
     opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-4)
     sch = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, 'min', factor=0.5, patience=5)
@@ -245,7 +257,8 @@ def run(cfg, data_path, device):
                 break
     dur = time.time() - t0
     return dict(cfg=cfg, nparam=nparam, best_ep=best_ep, best_ade5=best,
-                metrics={str(h * DT): dict(ade=best_metrics[h][0], fde=best_metrics[h][1])
+                metrics={str(h * DT): dict(ade=best_metrics[h][0], fde=best_metrics[h][1],
+                                           rmse=best_metrics[h][2])
                          for h in EVAL_STEPS},
                 seconds=round(dur, 1))
 
@@ -271,6 +284,14 @@ def main():
         'E4_integrate':     dict(enc='attn', conv='gatv2', clifford=True,  K=1, integrate=True),
         'E5_multimodal':    dict(enc='attn', conv='gatv2', clifford=True,  K=6, integrate=True),
         'E6_mm_noint':      dict(enc='attn', conv='gatv2', clifford=True,  K=6, integrate=False),
+        # ---- hyperparameter ablations (all on the E6 winning backbone) ----
+        'L1_layers1':       dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, n_layers=1),
+        'L2_layers2':       dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, n_layers=2),
+        'L3_layers3':       dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, n_layers=3),
+        'H1_heads1':        dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, heads=1),
+        'H2_heads2':        dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, heads=2),
+        'H4_heads4':        dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, heads=4),
+        'H8_heads8':        dict(enc='attn', conv='gatv2', clifford=True, K=6, integrate=False, heads=8),
     }
     if a.configs != 'all':
         catalogue = {k: catalogue[k] for k in a.configs.split(',')}
