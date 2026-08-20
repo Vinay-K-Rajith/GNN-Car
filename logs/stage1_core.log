@@ -1,0 +1,1266 @@
+﻿[v3] tag=raw device=cuda protocols=['random', 'temporal', 'agent'] configs=14 seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[v3] node_budget=6144 (~3.28 GiB peak alloc, measured)
+[v3] jobs total=420 already-done=0 to-run=420
+[v3] VRAM free=22.71 GiB of 23.99 GiB
+[v3] scenes=1880
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 1/420] random B0_baseline seed=42
+[done 1/420] random    B0_baseline     seed=42 val_ade5=1.3782 TEST_ade5=1.3763 TEST_rmse5=4.0705 ep=80/80 (110.6s) ETA=13.2h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 2/420] temporal B0_baseline seed=42
+[done 2/420] temporal  B0_baseline     seed=42 val_ade5=1.6290 TEST_ade5=1.7022 TEST_rmse5=5.3524 ep=53/65 (88.0s) ETA=11.8h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (4.3s)
+[start 3/420] agent B0_baseline seed=42
+[done 3/420] agent     B0_baseline     seed=42 val_ade5=1.3865 TEST_ade5=1.4009 TEST_rmse5=4.0992 ep=59/71 (193.8s) ETA=15.5h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.5s)
+[start 4/420] random E1_attn seed=42
+[done 4/420] random    E1_attn         seed=42 val_ade5=1.3982 TEST_ade5=1.3961 TEST_rmse5=4.0818 ep=71/80 (123.8s) ETA=15.3h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 5/420] temporal E1_attn seed=42
+[done 5/420] temporal  E1_attn         seed=42 val_ade5=1.7840 TEST_ade5=1.7047 TEST_rmse5=5.1604 ep=19/31 (46.0s) ETA=13.3h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.6s)
+[start 6/420] agent E1_attn seed=42
+[done 6/420] agent     E1_attn         seed=42 val_ade5=1.3581 TEST_ade5=1.3751 TEST_rmse5=4.0539 ep=65/77 (230.4s) ETA=15.6h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 7/420] random E2_gatv2 seed=42
+[done 7/420] random    E2_gatv2        seed=42 val_ade5=1.3679 TEST_ade5=1.3689 TEST_rmse5=4.0437 ep=78/80 (127.5s) ETA=15.4h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 8/420] temporal E2_gatv2 seed=42
+[done 8/420] temporal  E2_gatv2        seed=42 val_ade5=1.7382 TEST_ade5=1.7210 TEST_rmse5=5.1440 ep=20/32 (48.5s) ETA=14.2h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.6s)
+[start 9/420] agent E2_gatv2 seed=42
+[done 9/420] agent     E2_gatv2        seed=42 val_ade5=1.3679 TEST_ade5=1.3881 TEST_rmse5=4.1183 ep=58/70 (213.8s) ETA=15.4h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.1s)
+[start 10/420] random E3_clifford seed=42
+[done 10/420] random    E3_clifford     seed=42 val_ade5=1.3497 TEST_ade5=1.3459 TEST_rmse5=3.9345 ep=76/80 (139.3s) ETA=15.4h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 11/420] temporal E3_clifford seed=42
+[done 11/420] temporal  E3_clifford     seed=42 val_ade5=1.6967 TEST_ade5=1.7351 TEST_rmse5=4.9304 ep=27/39 (64.8s) ETA=14.7h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.5s)
+[start 12/420] agent E3_clifford seed=42
+[done 12/420] agent     E3_clifford     seed=42 val_ade5=1.3386 TEST_ade5=1.3602 TEST_rmse5=4.0221 ep=78/80 (266.1s) ETA=16.0h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 13/420] random E4_integrate seed=42
+[done 13/420] random    E4_integrate    seed=42 val_ade5=2.6531 TEST_ade5=2.6487 TEST_rmse5=7.0729 ep=1/13 (23.1s) ETA=14.9h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 14/420] temporal E4_integrate seed=42
+[done 14/420] temporal  E4_integrate    seed=42 val_ade5=1.8878 TEST_ade5=1.8534 TEST_rmse5=5.5047 ep=9/21 (35.3s) ETA=14.1h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.6s)
+[start 15/420] agent E4_integrate seed=42
+[done 15/420] agent     E4_integrate    seed=42 val_ade5=1.8849 TEST_ade5=1.9061 TEST_rmse5=5.5995 ep=3/15 (50.8s) ETA=13.6h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.2s)
+[start 16/420] random E5_multimodal seed=42
+[done 16/420] random    E5_multimodal   seed=42 val_ade5=0.7167 TEST_ade5=0.7143 TEST_rmse5=5.8675 ep=28/40 (71.0s) ETA=13.2h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 17/420] temporal E5_multimodal seed=42
+[done 17/420] temporal  E5_multimodal   seed=42 val_ade5=0.7340 TEST_ade5=0.7202 TEST_rmse5=5.7061 ep=19/31 (51.7s) ETA=12.7h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.7s)
+[start 18/420] agent E5_multimodal seed=42
+[done 18/420] agent     E5_multimodal   seed=42 val_ade5=0.7374 TEST_ade5=0.7452 TEST_rmse5=5.9807 ep=17/29 (98.6s) ETA=12.6h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 19/420] random F_full seed=42
+[done 19/420] random    F_full          seed=42 val_ade5=0.6123 TEST_ade5=0.6124 TEST_rmse5=4.5824 ep=77/80 (140.7s) ETA=12.8h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 20/420] temporal F_full seed=42
+[done 20/420] temporal  F_full          seed=42 val_ade5=0.6970 TEST_ade5=0.7135 TEST_rmse5=5.4897 ep=67/79 (132.2s) ETA=12.9h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.9s)
+[start 21/420] agent F_full seed=42
+[done 21/420] agent     F_full          seed=42 val_ade5=0.5882 TEST_ade5=0.5838 TEST_rmse5=5.1268 ep=77/80 (268.8s) ETA=13.7h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.4s)
+[start 22/420] random LOO_attn seed=42
+[done 22/420] random    LOO_attn        seed=42 val_ade5=0.5875 TEST_ade5=0.5875 TEST_rmse5=4.2561 ep=78/80 (130.7s) ETA=13.7h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 23/420] temporal LOO_attn seed=42
+[done 23/420] temporal  LOO_attn        seed=42 val_ade5=0.6755 TEST_ade5=0.7074 TEST_rmse5=5.1461 ep=77/80 (124.2s) ETA=13.7h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.8s)
+[start 24/420] agent LOO_attn seed=42
+[done 24/420] agent     LOO_attn        seed=42 val_ade5=0.5746 TEST_ade5=0.5746 TEST_rmse5=4.3408 ep=76/80 (249.4s) ETA=14.2h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.4s)
+[start 25/420] random LOO_gatv2 seed=42
+[done 25/420] random    LOO_gatv2       seed=42 val_ade5=0.5914 TEST_ade5=0.5911 TEST_rmse5=4.2881 ep=77/80 (136.3s) ETA=14.2h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 26/420] temporal LOO_gatv2 seed=42
+[done 26/420] temporal  LOO_gatv2       seed=42 val_ade5=0.6666 TEST_ade5=0.6536 TEST_rmse5=5.1381 ep=60/72 (116.5s) ETA=14.1h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.9s)
+[start 27/420] agent LOO_gatv2 seed=42
+[done 27/420] agent     LOO_gatv2       seed=42 val_ade5=0.5800 TEST_ade5=0.5751 TEST_rmse5=4.4285 ep=80/80 (259.6s) ETA=14.7h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.5s)
+[start 28/420] random LOO_clifford seed=42
+[done 28/420] random    LOO_clifford    seed=42 val_ade5=0.6028 TEST_ade5=0.6009 TEST_rmse5=4.4162 ep=80/80 (127.5s) ETA=14.6h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 29/420] temporal LOO_clifford seed=42
+[done 29/420] temporal  LOO_clifford    seed=42 val_ade5=0.6897 TEST_ade5=0.6833 TEST_rmse5=5.2387 ep=60/72 (108.7s) ETA=14.5h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.7s)
+[start 30/420] agent LOO_clifford seed=42
+[done 30/420] agent     LOO_clifford    seed=42 val_ade5=0.5771 TEST_ade5=0.5746 TEST_rmse5=4.3032 ep=79/80 (245.7s) ETA=14.9h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.4s)
+[start 31/420] random LOO_multimodal seed=42
+[done 31/420] random    LOO_multimodal  seed=42 val_ade5=1.3746 TEST_ade5=1.3693 TEST_rmse5=4.0262 ep=78/80 (139.4s) ETA=14.8h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 32/420] temporal LOO_multimodal seed=42
+[done 32/420] temporal  LOO_multimodal  seed=42 val_ade5=1.6881 TEST_ade5=1.7119 TEST_rmse5=4.9897 ep=27/39 (64.6s) ETA=14.6h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.8s)
+[start 33/420] agent LOO_multimodal seed=42
+[done 33/420] agent     LOO_multimodal  seed=42 val_ade5=1.3484 TEST_ade5=1.3722 TEST_rmse5=4.0508 ep=77/80 (266.1s) ETA=15.0h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.4s)
+[start 34/420] random BL_lstm seed=42
+[done 34/420] random    BL_lstm         seed=42 val_ade5=1.8447 TEST_ade5=1.8627 TEST_rmse5=5.9562 ep=79/80 (97.1s) ETA=14.8h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 35/420] temporal BL_lstm seed=42
+[done 35/420] temporal  BL_lstm         seed=42 val_ade5=2.6025 TEST_ade5=2.6136 TEST_rmse5=7.6817 ep=10/22 (26.0s) ETA=14.4h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.7s)
+[start 36/420] agent BL_lstm seed=42
+[done 36/420] agent     BL_lstm         seed=42 val_ade5=1.8274 TEST_ade5=1.8199 TEST_rmse5=5.8923 ep=62/74 (176.5s) ETA=14.5h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.4s)
+[start 37/420] random BL_lstm_K6 seed=42
+[done 37/420] random    BL_lstm_K6      seed=42 val_ade5=0.6871 TEST_ade5=0.6939 TEST_rmse5=6.3481 ep=74/80 (98.8s) ETA=14.4h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 38/420] temporal BL_lstm_K6 seed=42
+[done 38/420] temporal  BL_lstm_K6      seed=42 val_ade5=0.9359 TEST_ade5=0.8735 TEST_rmse5=9.4812 ep=16/28 (33.0s) ETA=14.1h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.7s)
+[start 39/420] agent BL_lstm_K6 seed=42
+[done 39/420] agent     BL_lstm_K6      seed=42 val_ade5=0.6820 TEST_ade5=0.6775 TEST_rmse5=6.4634 ep=79/80 (193.9s) ETA=14.2h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 40/420] random F_canon seed=42
+[done 40/420] random    F_canon         seed=42 val_ade5=0.6281 TEST_ade5=0.6276 TEST_rmse5=4.7223 ep=76/80 (129.0s) ETA=14.2h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 41/420] temporal F_canon seed=42
+[done 41/420] temporal  F_canon         seed=42 val_ade5=0.6535 TEST_ade5=0.6665 TEST_rmse5=5.3682 ep=68/80 (122.1s) ETA=14.1h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (3.8s)
+[start 42/420] agent F_canon seed=42
+[done 42/420] agent     F_canon         seed=42 val_ade5=0.6194 TEST_ade5=0.6169 TEST_rmse5=4.6651 ep=78/80 (248.0s) ETA=14.4h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.5s)
+[start 43/420] random B0_baseline seed=43
+[done 43/420] random    B0_baseline     seed=43 val_ade5=1.3410 TEST_ade5=1.3539 TEST_rmse5=4.0346 ep=73/80 (110.2s) ETA=14.3h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 44/420] temporal B0_baseline seed=43
+[done 44/420] temporal  B0_baseline     seed=43 val_ade5=1.6204 TEST_ade5=1.7093 TEST_rmse5=5.3777 ep=41/53 (70.8s) ETA=14.1h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 45/420] agent B0_baseline seed=43
+[done 45/420] agent     B0_baseline     seed=43 val_ade5=1.3942 TEST_ade5=1.3811 TEST_rmse5=4.1147 ep=51/63 (169.7s) ETA=14.1h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.3s)
+[start 46/420] random E1_attn seed=43
+[done 46/420] random    E1_attn         seed=43 val_ade5=1.3819 TEST_ade5=1.3897 TEST_rmse5=4.1046 ep=76/80 (120.8s) ETA=14.1h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 47/420] temporal E1_attn seed=43
+[done 47/420] temporal  E1_attn         seed=43 val_ade5=1.6268 TEST_ade5=1.8316 TEST_rmse5=5.5896 ep=70/80 (116.5s) ETA=14.0h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.9s)
+[start 48/420] agent E1_attn seed=43
+[done 48/420] agent     E1_attn         seed=43 val_ade5=1.4124 TEST_ade5=1.4026 TEST_rmse5=4.0960 ep=50/62 (183.0s) ETA=14.1h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.3s)
+[start 49/420] random E2_gatv2 seed=43
+[done 49/420] random    E2_gatv2        seed=43 val_ade5=1.3294 TEST_ade5=1.3444 TEST_rmse5=3.9577 ep=79/80 (124.8s) ETA=14.0h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 50/420] temporal E2_gatv2 seed=43
+[done 50/420] temporal  E2_gatv2        seed=43 val_ade5=1.6175 TEST_ade5=1.8398 TEST_rmse5=5.6969 ep=61/73 (109.8s) ETA=13.9h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (4.0s)
+[start 51/420] agent E2_gatv2 seed=43
+[done 51/420] agent     E2_gatv2        seed=43 val_ade5=1.3807 TEST_ade5=1.3781 TEST_rmse5=4.0686 ep=80/80 (243.7s) ETA=14.1h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.6s)
+[start 52/420] random E3_clifford seed=43
+[done 52/420] random    E3_clifford     seed=43 val_ade5=1.3669 TEST_ade5=1.3831 TEST_rmse5=4.0581 ep=79/80 (137.3s) ETA=14.1h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 53/420] temporal E3_clifford seed=43
+[done 53/420] temporal  E3_clifford     seed=43 val_ade5=1.6025 TEST_ade5=1.8015 TEST_rmse5=5.2530 ep=71/80 (132.4s) ETA=14.0h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 54/420] agent E3_clifford seed=43
+[done 54/420] agent     E3_clifford     seed=43 val_ade5=1.3685 TEST_ade5=1.3742 TEST_rmse5=4.0295 ep=59/71 (236.8s) ETA=14.2h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.4s)
+[start 55/420] random E4_integrate seed=43
+[done 55/420] random    E4_integrate    seed=43 val_ade5=1.9849 TEST_ade5=2.0065 TEST_rmse5=5.7697 ep=3/15 (26.2s) ETA=14.0h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 56/420] temporal E4_integrate seed=43
+[done 56/420] temporal  E4_integrate    seed=43 val_ade5=1.9821 TEST_ade5=2.0037 TEST_rmse5=5.6625 ep=5/17 (28.7s) ETA=13.7h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 57/420] agent E4_integrate seed=43
+[done 57/420] agent     E4_integrate    seed=43 val_ade5=2.0638 TEST_ade5=2.0584 TEST_rmse5=5.5550 ep=4/16 (54.6s) ETA=13.5h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.3s)
+[start 58/420] random E5_multimodal seed=43
+[done 58/420] random    E5_multimodal   seed=43 val_ade5=0.7265 TEST_ade5=0.7339 TEST_rmse5=5.2984 ep=14/26 (45.4s) ETA=13.4h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 59/420] temporal E5_multimodal seed=43
+[done 59/420] temporal  E5_multimodal   seed=43 val_ade5=0.6983 TEST_ade5=0.6909 TEST_rmse5=5.5184 ep=22/34 (57.8s) ETA=13.2h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.7s)
+[start 60/420] agent E5_multimodal seed=43
+[done 60/420] agent     E5_multimodal   seed=43 val_ade5=0.7111 TEST_ade5=0.7061 TEST_rmse5=5.8243 ep=13/25 (85.5s) ETA=13.1h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.2s)
+[start 61/420] random F_full seed=43
+[done 61/420] random    F_full          seed=43 val_ade5=0.5889 TEST_ade5=0.5954 TEST_rmse5=4.6874 ep=74/80 (139.3s) ETA=13.1h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 62/420] temporal F_full seed=43
+[done 62/420] temporal  F_full          seed=43 val_ade5=0.6796 TEST_ade5=0.6828 TEST_rmse5=5.2034 ep=60/72 (120.6s) ETA=13.0h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 63/420] agent F_full seed=43
+[done 63/420] agent     F_full          seed=43 val_ade5=0.6011 TEST_ade5=0.5990 TEST_rmse5=4.3872 ep=80/80 (270.0s) ETA=13.2h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.4s)
+[start 64/420] random LOO_attn seed=43
+[done 64/420] random    LOO_attn        seed=43 val_ade5=0.5782 TEST_ade5=0.5815 TEST_rmse5=4.3715 ep=75/80 (128.9s) ETA=13.2h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 65/420] temporal LOO_attn seed=43
+[done 65/420] temporal  LOO_attn        seed=43 val_ade5=0.7018 TEST_ade5=0.6983 TEST_rmse5=5.8654 ep=43/55 (85.9s) ETA=13.1h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (4.0s)
+[start 66/420] agent LOO_attn seed=43
+[done 66/420] agent     LOO_attn        seed=43 val_ade5=0.5745 TEST_ade5=0.5667 TEST_rmse5=4.3806 ep=80/80 (250.0s) ETA=13.2h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.5s)
+[start 67/420] random LOO_gatv2 seed=43
+[done 67/420] random    LOO_gatv2       seed=43 val_ade5=0.5992 TEST_ade5=0.6067 TEST_rmse5=4.4759 ep=79/80 (135.1s) ETA=13.2h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 68/420] temporal LOO_gatv2 seed=43
+[done 68/420] temporal  LOO_gatv2       seed=43 val_ade5=0.6454 TEST_ade5=0.6576 TEST_rmse5=5.5056 ep=70/80 (130.2s) ETA=13.1h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 69/420] agent LOO_gatv2 seed=43
+[done 69/420] agent     LOO_gatv2       seed=43 val_ade5=0.5801 TEST_ade5=0.5741 TEST_rmse5=4.2792 ep=77/80 (261.4s) ETA=13.3h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.4s)
+[start 70/420] random LOO_clifford seed=43
+[done 70/420] random    LOO_clifford    seed=43 val_ade5=0.6064 TEST_ade5=0.6129 TEST_rmse5=4.3948 ep=79/80 (126.2s) ETA=13.2h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.5s)
+[start 71/420] temporal LOO_clifford seed=43
+[done 71/420] temporal  LOO_clifford    seed=43 val_ade5=0.6879 TEST_ade5=0.6738 TEST_rmse5=5.1187 ep=57/69 (104.6s) ETA=13.2h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.8s)
+[start 72/420] agent LOO_clifford seed=43
+[done 72/420] agent     LOO_clifford    seed=43 val_ade5=0.5906 TEST_ade5=0.5870 TEST_rmse5=5.7464 ep=76/80 (247.5s) ETA=13.3h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.4s)
+[start 73/420] random LOO_multimodal seed=43
+[done 73/420] random    LOO_multimodal  seed=43 val_ade5=1.3819 TEST_ade5=1.3973 TEST_rmse5=4.1178 ep=77/80 (137.6s) ETA=13.3h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 74/420] temporal LOO_multimodal seed=43
+[done 74/420] temporal  LOO_multimodal  seed=43 val_ade5=1.6464 TEST_ade5=1.6490 TEST_rmse5=5.0168 ep=37/49 (81.1s) ETA=13.1h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.9s)
+[start 75/420] agent LOO_multimodal seed=43
+[done 75/420] agent     LOO_multimodal  seed=43 val_ade5=1.3711 TEST_ade5=1.3716 TEST_rmse5=4.0394 ep=59/71 (237.6s) ETA=13.2h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.5s)
+[start 76/420] random BL_lstm seed=43
+[done 76/420] random    BL_lstm         seed=43 val_ade5=1.8461 TEST_ade5=1.8536 TEST_rmse5=5.9542 ep=76/80 (96.5s) ETA=13.2h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 77/420] temporal BL_lstm seed=43
+[done 77/420] temporal  BL_lstm         seed=43 val_ade5=2.4923 TEST_ade5=2.3724 TEST_rmse5=6.9470 ep=6/18 (21.3s) ETA=13.0h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.7s)
+[start 78/420] agent BL_lstm seed=43
+[done 78/420] agent     BL_lstm         seed=43 val_ade5=1.8479 TEST_ade5=1.8500 TEST_rmse5=5.9504 ep=47/59 (141.4s) ETA=12.9h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.2s)
+[start 79/420] random BL_lstm_K6 seed=43
+[done 79/420] random    BL_lstm_K6      seed=43 val_ade5=0.6696 TEST_ade5=0.6727 TEST_rmse5=6.4409 ep=75/80 (98.1s) ETA=12.9h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 80/420] temporal BL_lstm_K6 seed=43
+[done 80/420] temporal  BL_lstm_K6      seed=43 val_ade5=0.8905 TEST_ade5=0.8018 TEST_rmse5=7.2500 ep=15/27 (32.3s) ETA=12.7h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.7s)
+[start 81/420] agent BL_lstm_K6 seed=43
+[done 81/420] agent     BL_lstm_K6      seed=43 val_ade5=0.6720 TEST_ade5=0.6708 TEST_rmse5=6.1964 ep=80/80 (193.5s) ETA=12.7h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.4s)
+[start 82/420] random F_canon seed=43
+[done 82/420] random    F_canon         seed=43 val_ade5=0.6426 TEST_ade5=0.6492 TEST_rmse5=4.5483 ep=79/80 (127.4s) ETA=12.7h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 83/420] temporal F_canon seed=43
+[done 83/420] temporal  F_canon         seed=43 val_ade5=0.6420 TEST_ade5=0.6442 TEST_rmse5=5.0700 ep=79/80 (122.7s) ETA=12.7h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (3.9s)
+[start 84/420] agent F_canon seed=43
+[done 84/420] agent     F_canon         seed=43 val_ade5=0.6428 TEST_ade5=0.6360 TEST_rmse5=4.3577 ep=80/80 (248.5s) ETA=12.7h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 85/420] random B0_baseline seed=44
+[done 85/420] random    B0_baseline     seed=44 val_ade5=1.3877 TEST_ade5=1.3859 TEST_rmse5=4.1074 ep=75/80 (112.0s) ETA=12.7h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 86/420] temporal B0_baseline seed=44
+[done 86/420] temporal  B0_baseline     seed=44 val_ade5=1.6326 TEST_ade5=1.6377 TEST_rmse5=5.1352 ep=47/59 (78.0s) ETA=12.6h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.7s)
+[start 87/420] agent B0_baseline seed=44
+[done 87/420] agent     B0_baseline     seed=44 val_ade5=1.3678 TEST_ade5=1.4200 TEST_rmse5=4.3131 ep=60/72 (195.0s) ETA=12.6h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.3s)
+[start 88/420] random E1_attn seed=44
+[done 88/420] random    E1_attn         seed=44 val_ade5=1.3771 TEST_ade5=1.3761 TEST_rmse5=4.0413 ep=80/80 (122.2s) ETA=12.6h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 89/420] temporal E1_attn seed=44
+[done 89/420] temporal  E1_attn         seed=44 val_ade5=1.6757 TEST_ade5=1.7419 TEST_rmse5=5.2617 ep=46/58 (84.3s) ETA=12.5h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 90/420] agent E1_attn seed=44
+[done 90/420] agent     E1_attn         seed=44 val_ade5=1.4022 TEST_ade5=1.4484 TEST_rmse5=4.3287 ep=53/65 (191.2s) ETA=12.5h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 91/420] random E2_gatv2 seed=44
+[done 91/420] random    E2_gatv2        seed=44 val_ade5=1.3888 TEST_ade5=1.3867 TEST_rmse5=4.0922 ep=79/80 (126.6s) ETA=12.5h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 92/420] temporal E2_gatv2 seed=44
+[done 92/420] temporal  E2_gatv2        seed=44 val_ade5=1.6222 TEST_ade5=1.8514 TEST_rmse5=5.7962 ep=77/80 (120.0s) ETA=12.4h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.9s)
+[start 93/420] agent E2_gatv2 seed=44
+[done 93/420] agent     E2_gatv2        seed=44 val_ade5=1.3816 TEST_ade5=1.4311 TEST_rmse5=4.3654 ep=53/65 (199.0s) ETA=12.4h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.2s)
+[start 94/420] random E3_clifford seed=44
+[done 94/420] random    E3_clifford     seed=44 val_ade5=1.3409 TEST_ade5=1.3417 TEST_rmse5=3.9407 ep=79/80 (139.5s) ETA=12.4h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 95/420] temporal E3_clifford seed=44
+[done 95/420] temporal  E3_clifford     seed=44 val_ade5=1.6507 TEST_ade5=1.7975 TEST_rmse5=5.4389 ep=47/59 (97.6s) ETA=12.3h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 96/420] agent E3_clifford seed=44
+[done 96/420] agent     E3_clifford     seed=44 val_ade5=1.3408 TEST_ade5=1.4009 TEST_rmse5=4.1969 ep=70/80 (266.8s) ETA=12.4h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.5s)
+[start 97/420] random E4_integrate seed=44
+[done 97/420] random    E4_integrate    seed=44 val_ade5=2.2467 TEST_ade5=2.2024 TEST_rmse5=5.8859 ep=8/20 (35.6s) ETA=12.3h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 98/420] temporal E4_integrate seed=44
+[done 98/420] temporal  E4_integrate    seed=44 val_ade5=1.9993 TEST_ade5=1.9837 TEST_rmse5=5.6450 ep=6/18 (29.9s) ETA=12.1h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.7s)
+[start 99/420] agent E4_integrate seed=44
+[done 99/420] agent     E4_integrate    seed=44 val_ade5=1.8735 TEST_ade5=1.9001 TEST_rmse5=5.5729 ep=5/17 (57.9s) ETA=12.0h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.1s)
+[start 100/420] random E5_multimodal seed=44
+[done 100/420] random    E5_multimodal   seed=44 val_ade5=0.6561 TEST_ade5=0.6531 TEST_rmse5=4.7157 ep=27/39 (69.1s) ETA=12.0h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 101/420] temporal E5_multimodal seed=44
+[done 101/420] temporal  E5_multimodal   seed=44 val_ade5=0.7249 TEST_ade5=0.7502 TEST_rmse5=5.6463 ep=22/34 (57.6s) ETA=11.8h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.6s)
+[start 102/420] agent E5_multimodal seed=44
+[done 102/420] agent     E5_multimodal   seed=44 val_ade5=0.6848 TEST_ade5=0.7108 TEST_rmse5=5.5935 ep=16/28 (95.5s) ETA=11.8h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.2s)
+[start 103/420] random F_full seed=44
+[done 103/420] random    F_full          seed=44 val_ade5=0.6360 TEST_ade5=0.6302 TEST_rmse5=4.4150 ep=76/80 (141.3s) ETA=11.8h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 104/420] temporal F_full seed=44
+[done 104/420] temporal  F_full          seed=44 val_ade5=0.6849 TEST_ade5=0.6817 TEST_rmse5=5.4753 ep=57/69 (115.5s) ETA=11.7h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 105/420] agent F_full seed=44
+[done 105/420] agent     F_full          seed=44 val_ade5=0.6038 TEST_ade5=0.6365 TEST_rmse5=4.6809 ep=80/80 (269.0s) ETA=11.8h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 106/420] random LOO_attn seed=44
+[done 106/420] random    LOO_attn        seed=44 val_ade5=0.6008 TEST_ade5=0.5979 TEST_rmse5=4.4902 ep=74/80 (130.7s) ETA=11.7h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 107/420] temporal LOO_attn seed=44
+[done 107/420] temporal  LOO_attn        seed=44 val_ade5=0.6726 TEST_ade5=0.6763 TEST_rmse5=5.1822 ep=54/66 (102.5s) ETA=11.7h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 108/420] agent LOO_attn seed=44
+[done 108/420] agent     LOO_attn        seed=44 val_ade5=0.5733 TEST_ade5=0.6023 TEST_rmse5=4.5333 ep=79/80 (249.3s) ETA=11.7h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 109/420] random LOO_gatv2 seed=44
+[done 109/420] random    LOO_gatv2       seed=44 val_ade5=0.6262 TEST_ade5=0.6210 TEST_rmse5=4.4370 ep=78/80 (137.1s) ETA=11.7h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 110/420] temporal LOO_gatv2 seed=44
+[done 110/420] temporal  LOO_gatv2       seed=44 val_ade5=0.6675 TEST_ade5=0.6728 TEST_rmse5=6.0067 ep=57/69 (112.6s) ETA=11.7h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 111/420] agent LOO_gatv2 seed=44
+[done 111/420] agent     LOO_gatv2       seed=44 val_ade5=0.5748 TEST_ade5=0.6054 TEST_rmse5=5.0849 ep=73/80 (261.8s) ETA=11.7h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.3s)
+[start 112/420] random LOO_clifford seed=44
+[done 112/420] random    LOO_clifford    seed=44 val_ade5=0.6187 TEST_ade5=0.6152 TEST_rmse5=4.8745 ep=74/80 (128.3s) ETA=11.7h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 113/420] temporal LOO_clifford seed=44
+[done 113/420] temporal  LOO_clifford    seed=44 val_ade5=0.6641 TEST_ade5=0.6774 TEST_rmse5=5.4475 ep=67/79 (120.2s) ETA=11.6h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.9s)
+[start 114/420] agent LOO_clifford seed=44
+[done 114/420] agent     LOO_clifford    seed=44 val_ade5=0.5681 TEST_ade5=0.5992 TEST_rmse5=4.4743 ep=80/80 (245.9s) ETA=11.7h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.3s)
+[start 115/420] random LOO_multimodal seed=44
+[done 115/420] random    LOO_multimodal  seed=44 val_ade5=1.3951 TEST_ade5=1.3960 TEST_rmse5=4.0933 ep=79/80 (139.6s) ETA=11.6h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 116/420] temporal LOO_multimodal seed=44
+[done 116/420] temporal  LOO_multimodal  seed=44 val_ade5=1.6586 TEST_ade5=1.8765 TEST_rmse5=5.7220 ep=51/63 (104.2s) ETA=11.6h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (4.0s)
+[start 117/420] agent LOO_multimodal seed=44
+[done 117/420] agent     LOO_multimodal  seed=44 val_ade5=1.3459 TEST_ade5=1.4001 TEST_rmse5=4.2501 ep=62/74 (246.1s) ETA=11.6h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 118/420] random BL_lstm seed=44
+[done 118/420] random    BL_lstm         seed=44 val_ade5=1.8324 TEST_ade5=1.8349 TEST_rmse5=5.8818 ep=75/80 (97.4s) ETA=11.6h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 119/420] temporal BL_lstm seed=44
+[done 119/420] temporal  BL_lstm         seed=44 val_ade5=2.2821 TEST_ade5=2.5415 TEST_rmse5=8.3943 ep=37/49 (56.9s) ETA=11.5h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.7s)
+[start 120/420] agent BL_lstm seed=44
+[done 120/420] agent     BL_lstm         seed=44 val_ade5=1.8520 TEST_ade5=1.8564 TEST_rmse5=5.9429 ep=55/67 (159.9s) ETA=11.4h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.4s)
+[start 121/420] random BL_lstm_K6 seed=44
+[done 121/420] random    BL_lstm_K6      seed=44 val_ade5=0.6917 TEST_ade5=0.6910 TEST_rmse5=6.3064 ep=75/80 (98.9s) ETA=11.4h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 122/420] temporal BL_lstm_K6 seed=44
+[done 122/420] temporal  BL_lstm_K6      seed=44 val_ade5=0.8786 TEST_ade5=0.8360 TEST_rmse5=10.2893 ep=11/23 (27.5s) ETA=11.3h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.7s)
+[start 123/420] agent BL_lstm_K6 seed=44
+[done 123/420] agent     BL_lstm_K6      seed=44 val_ade5=0.6793 TEST_ade5=0.6939 TEST_rmse5=6.3557 ep=76/80 (193.3s) ETA=11.3h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.2s)
+[start 124/420] random F_canon seed=44
+[done 124/420] random    F_canon         seed=44 val_ade5=0.6300 TEST_ade5=0.6239 TEST_rmse5=4.5196 ep=76/80 (128.9s) ETA=11.2h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 125/420] temporal F_canon seed=44
+[done 125/420] temporal  F_canon         seed=44 val_ade5=0.6561 TEST_ade5=0.6577 TEST_rmse5=4.9645 ep=73/80 (122.6s) ETA=11.2h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (3.8s)
+[start 126/420] agent F_canon seed=44
+[done 126/420] agent     F_canon         seed=44 val_ade5=0.6059 TEST_ade5=0.6334 TEST_rmse5=4.7726 ep=74/80 (248.5s) ETA=11.2h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.5s)
+[start 127/420] random B0_baseline seed=45
+[done 127/420] random    B0_baseline     seed=45 val_ade5=1.3914 TEST_ade5=1.3996 TEST_rmse5=4.1844 ep=80/80 (111.8s) ETA=11.2h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 128/420] temporal B0_baseline seed=45
+[done 128/420] temporal  B0_baseline     seed=45 val_ade5=1.6307 TEST_ade5=1.6673 TEST_rmse5=5.1031 ep=53/65 (86.3s) ETA=11.1h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 129/420] agent B0_baseline seed=45
+[done 129/420] agent     B0_baseline     seed=45 val_ade5=1.3654 TEST_ade5=1.3469 TEST_rmse5=3.9363 ep=77/80 (216.2s) ETA=11.1h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.7s)
+[start 130/420] random E1_attn seed=45
+[done 130/420] random    E1_attn         seed=45 val_ade5=1.3577 TEST_ade5=1.3732 TEST_rmse5=4.0719 ep=80/80 (121.9s) ETA=11.1h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 131/420] temporal E1_attn seed=45
+[done 131/420] temporal  E1_attn         seed=45 val_ade5=1.5940 TEST_ade5=1.7445 TEST_rmse5=5.2935 ep=70/80 (116.4s) ETA=11.0h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 132/420] agent E1_attn seed=45
+[done 132/420] agent     E1_attn         seed=45 val_ade5=1.3429 TEST_ade5=1.3267 TEST_rmse5=3.8328 ep=76/80 (235.7s) ETA=11.0h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.3s)
+[start 133/420] random E2_gatv2 seed=45
+[done 133/420] random    E2_gatv2        seed=45 val_ade5=1.3712 TEST_ade5=1.3877 TEST_rmse5=4.1040 ep=80/80 (126.1s) ETA=11.0h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 134/420] temporal E2_gatv2 seed=45
+[done 134/420] temporal  E2_gatv2        seed=45 val_ade5=1.6346 TEST_ade5=1.7907 TEST_rmse5=5.4308 ep=53/65 (97.3s) ETA=10.9h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 135/420] agent E2_gatv2 seed=45
+[done 135/420] agent     E2_gatv2        seed=45 val_ade5=1.3517 TEST_ade5=1.3312 TEST_rmse5=3.8107 ep=76/80 (243.6s) ETA=11.0h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.4s)
+[start 136/420] random E3_clifford seed=45
+[done 136/420] random    E3_clifford     seed=45 val_ade5=1.3487 TEST_ade5=1.3631 TEST_rmse5=4.0194 ep=80/80 (139.1s) ETA=10.9h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 137/420] temporal E3_clifford seed=45
+[done 137/420] temporal  E3_clifford     seed=45 val_ade5=1.6902 TEST_ade5=1.6807 TEST_rmse5=5.1007 ep=34/46 (76.5s) ETA=10.9h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 138/420] agent E3_clifford seed=45
+[done 138/420] agent     E3_clifford     seed=45 val_ade5=1.3337 TEST_ade5=1.3224 TEST_rmse5=3.7752 ep=71/80 (266.5s) ETA=10.9h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.5s)
+[start 139/420] random E4_integrate seed=45
+[done 139/420] random    E4_integrate    seed=45 val_ade5=1.8459 TEST_ade5=1.8392 TEST_rmse5=5.3677 ep=6/18 (31.6s) ETA=10.8h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 140/420] temporal E4_integrate seed=45
+[done 140/420] temporal  E4_integrate    seed=45 val_ade5=1.9412 TEST_ade5=1.8556 TEST_rmse5=5.3906 ep=4/16 (27.1s) ETA=10.7h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.7s)
+[start 141/420] agent E4_integrate seed=45
+[done 141/420] agent     E4_integrate    seed=45 val_ade5=1.8884 TEST_ade5=1.8427 TEST_rmse5=5.2783 ep=5/17 (57.7s) ETA=10.6h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.1s)
+[start 142/420] random E5_multimodal seed=45
+[done 142/420] random    E5_multimodal   seed=45 val_ade5=0.7076 TEST_ade5=0.7152 TEST_rmse5=5.2265 ep=25/37 (65.9s) ETA=10.5h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 143/420] temporal E5_multimodal seed=45
+[done 143/420] temporal  E5_multimodal   seed=45 val_ade5=0.7765 TEST_ade5=0.7753 TEST_rmse5=5.6401 ep=24/36 (60.2s) ETA=10.5h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.7s)
+[start 144/420] agent E5_multimodal seed=45
+[done 144/420] agent     E5_multimodal   seed=45 val_ade5=0.7230 TEST_ade5=0.7321 TEST_rmse5=5.7327 ep=16/28 (95.4s) ETA=10.4h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.3s)
+[start 145/420] random F_full seed=45
+[done 145/420] random    F_full          seed=45 val_ade5=0.6010 TEST_ade5=0.6037 TEST_rmse5=4.2953 ep=80/80 (140.6s) ETA=10.4h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 146/420] temporal F_full seed=45
+[done 146/420] temporal  F_full          seed=45 val_ade5=0.6669 TEST_ade5=0.6846 TEST_rmse5=5.1863 ep=66/78 (130.6s) ETA=10.3h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (4.1s)
+[start 147/420] agent F_full seed=45
+[done 147/420] agent     F_full          seed=45 val_ade5=0.5833 TEST_ade5=0.5908 TEST_rmse5=4.5356 ep=80/80 (269.1s) ETA=10.4h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.3s)
+[start 148/420] random LOO_attn seed=45
+[done 148/420] random    LOO_attn        seed=45 val_ade5=0.5955 TEST_ade5=0.5979 TEST_rmse5=4.3324 ep=80/80 (130.5s) ETA=10.3h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 149/420] temporal LOO_attn seed=45
+[done 149/420] temporal  LOO_attn        seed=45 val_ade5=0.6900 TEST_ade5=0.6709 TEST_rmse5=5.3310 ep=40/52 (80.4s) ETA=10.3h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.9s)
+[start 150/420] agent LOO_attn seed=45
+[done 150/420] agent     LOO_attn        seed=45 val_ade5=0.5812 TEST_ade5=0.5873 TEST_rmse5=4.1726 ep=77/80 (250.9s) ETA=10.3h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.4s)
+[start 151/420] random LOO_gatv2 seed=45
+[done 151/420] random    LOO_gatv2       seed=45 val_ade5=0.6086 TEST_ade5=0.6099 TEST_rmse5=4.8814 ep=79/80 (136.9s) ETA=10.2h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 152/420] temporal LOO_gatv2 seed=45
+[done 152/420] temporal  LOO_gatv2       seed=45 val_ade5=0.6498 TEST_ade5=0.6424 TEST_rmse5=5.4293 ep=61/73 (118.9s) ETA=10.2h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 153/420] agent LOO_gatv2 seed=45
+[done 153/420] agent     LOO_gatv2       seed=45 val_ade5=0.5767 TEST_ade5=0.5799 TEST_rmse5=4.6552 ep=77/80 (260.6s) ETA=10.2h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.6s)
+[start 154/420] random LOO_clifford seed=45
+[done 154/420] random    LOO_clifford    seed=45 val_ade5=0.6011 TEST_ade5=0.6046 TEST_rmse5=4.6597 ep=79/80 (127.7s) ETA=10.2h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 155/420] temporal LOO_clifford seed=45
+[done 155/420] temporal  LOO_clifford    seed=45 val_ade5=0.6769 TEST_ade5=0.6919 TEST_rmse5=5.4731 ep=57/69 (105.2s) ETA=10.1h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 156/420] agent LOO_clifford seed=45
+[done 156/420] agent     LOO_clifford    seed=45 val_ade5=0.5750 TEST_ade5=0.5819 TEST_rmse5=4.3143 ep=79/80 (247.3s) ETA=10.1h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.4s)
+[start 157/420] random LOO_multimodal seed=45
+[done 157/420] random    LOO_multimodal  seed=45 val_ade5=1.3417 TEST_ade5=1.3564 TEST_rmse5=3.9963 ep=76/80 (139.4s) ETA=10.1h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 158/420] temporal LOO_multimodal seed=45
+[done 158/420] temporal  LOO_multimodal  seed=45 val_ade5=1.6676 TEST_ade5=1.6543 TEST_rmse5=5.0812 ep=33/45 (74.9s) ETA=10.0h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.8s)
+[start 159/420] agent LOO_multimodal seed=45
+[done 159/420] agent     LOO_multimodal  seed=45 val_ade5=1.3608 TEST_ade5=1.3426 TEST_rmse5=3.8542 ep=74/80 (266.9s) ETA=10.1h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.6s)
+[start 160/420] random BL_lstm seed=45
+[done 160/420] random    BL_lstm         seed=45 val_ade5=1.8756 TEST_ade5=1.8712 TEST_rmse5=5.9936 ep=77/80 (97.3s) ETA=10.0h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 161/420] temporal BL_lstm seed=45
+[done 161/420] temporal  BL_lstm         seed=45 val_ade5=2.3382 TEST_ade5=2.7498 TEST_rmse5=8.9505 ep=41/53 (61.5s) ETA=9.9h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.7s)
+[start 162/420] agent BL_lstm seed=45
+[done 162/420] agent     BL_lstm         seed=45 val_ade5=1.8590 TEST_ade5=1.8078 TEST_rmse5=5.7314 ep=59/71 (170.1s) ETA=9.9h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.3s)
+[start 163/420] random BL_lstm_K6 seed=45
+[done 163/420] random    BL_lstm_K6      seed=45 val_ade5=0.6876 TEST_ade5=0.6877 TEST_rmse5=6.4531 ep=75/80 (99.0s) ETA=9.9h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 164/420] temporal BL_lstm_K6 seed=45
+[done 164/420] temporal  BL_lstm_K6      seed=45 val_ade5=0.9239 TEST_ade5=0.8300 TEST_rmse5=8.7538 ep=14/26 (30.8s) ETA=9.8h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.7s)
+[start 165/420] agent BL_lstm_K6 seed=45
+[done 165/420] agent     BL_lstm_K6      seed=45 val_ade5=0.6721 TEST_ade5=0.6726 TEST_rmse5=6.0753 ep=79/80 (193.8s) ETA=9.8h
+[split] random seed=45 target-nodes train/val/test = 139963/30966/29504 (2.3s)
+[start 166/420] random F_canon seed=45
+[done 166/420] random    F_canon         seed=45 val_ade5=0.6176 TEST_ade5=0.6191 TEST_rmse5=4.5881 ep=79/80 (128.9s) ETA=9.7h
+[split] temporal seed=45 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 167/420] temporal F_canon seed=45
+[done 167/420] temporal  F_canon         seed=45 val_ade5=0.6405 TEST_ade5=0.6428 TEST_rmse5=5.1256 ep=78/80 (122.8s) ETA=9.7h
+[split] agent seed=45 target-nodes train/val/test = 140521/30454/29458 (3.7s)
+[start 168/420] agent F_canon seed=45
+[done 168/420] agent     F_canon         seed=45 val_ade5=0.6067 TEST_ade5=0.6093 TEST_rmse5=4.3745 ep=80/80 (248.7s) ETA=9.7h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.6s)
+[start 169/420] random B0_baseline seed=46
+[done 169/420] random    B0_baseline     seed=46 val_ade5=1.4253 TEST_ade5=1.3996 TEST_rmse5=4.2004 ep=79/80 (112.6s) ETA=9.6h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 170/420] temporal B0_baseline seed=46
+[done 170/420] temporal  B0_baseline     seed=46 val_ade5=1.7496 TEST_ade5=1.6816 TEST_rmse5=5.1106 ep=12/24 (31.9s) ETA=9.6h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.7s)
+[start 171/420] agent B0_baseline seed=46
+[done 171/420] agent     B0_baseline     seed=46 val_ade5=1.3733 TEST_ade5=1.3505 TEST_rmse5=3.9945 ep=58/70 (189.4s) ETA=9.5h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.3s)
+[start 172/420] random E1_attn seed=46
+[done 172/420] random    E1_attn         seed=46 val_ade5=1.4140 TEST_ade5=1.3867 TEST_rmse5=4.0763 ep=75/80 (122.9s) ETA=9.5h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 173/420] temporal E1_attn seed=46
+[done 173/420] temporal  E1_attn         seed=46 val_ade5=1.7578 TEST_ade5=1.7376 TEST_rmse5=5.1780 ep=15/27 (39.0s) ETA=9.4h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.7s)
+[start 174/420] agent E1_attn seed=46
+[done 174/420] agent     E1_attn         seed=46 val_ade5=1.3932 TEST_ade5=1.3711 TEST_rmse5=3.9681 ep=61/73 (215.8s) ETA=9.4h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 175/420] random E2_gatv2 seed=46
+[done 175/420] random    E2_gatv2        seed=46 val_ade5=1.4466 TEST_ade5=1.4110 TEST_rmse5=4.1886 ep=75/80 (126.6s) ETA=9.4h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 176/420] temporal E2_gatv2 seed=46
+[done 176/420] temporal  E2_gatv2        seed=46 val_ade5=1.6546 TEST_ade5=1.6600 TEST_rmse5=5.0893 ep=42/54 (81.7s) ETA=9.3h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.9s)
+[start 177/420] agent E2_gatv2 seed=46
+[done 177/420] agent     E2_gatv2        seed=46 val_ade5=1.3984 TEST_ade5=1.3785 TEST_rmse5=4.0404 ep=72/80 (243.2s) ETA=9.3h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.5s)
+[start 178/420] random E3_clifford seed=46
+[done 178/420] random    E3_clifford     seed=46 val_ade5=1.3550 TEST_ade5=1.3265 TEST_rmse5=3.8676 ep=80/80 (139.7s) ETA=9.3h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 179/420] temporal E3_clifford seed=46
+[done 179/420] temporal  E3_clifford     seed=46 val_ade5=1.6935 TEST_ade5=1.7172 TEST_rmse5=4.9177 ep=18/30 (49.8s) ETA=9.2h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.9s)
+[start 180/420] agent E3_clifford seed=46
+[done 180/420] agent     E3_clifford     seed=46 val_ade5=1.3464 TEST_ade5=1.3245 TEST_rmse5=3.8372 ep=75/80 (266.9s) ETA=9.2h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.5s)
+[start 181/420] random E4_integrate seed=46
+[done 181/420] random    E4_integrate    seed=46 val_ade5=1.7827 TEST_ade5=1.7505 TEST_rmse5=5.0697 ep=7/19 (33.2s) ETA=9.2h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 182/420] temporal E4_integrate seed=46
+[done 182/420] temporal  E4_integrate    seed=46 val_ade5=1.9978 TEST_ade5=1.9291 TEST_rmse5=5.5468 ep=8/20 (33.2s) ETA=9.1h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.8s)
+[start 183/420] agent E4_integrate seed=46
+[done 183/420] agent     E4_integrate    seed=46 val_ade5=1.8926 TEST_ade5=1.8622 TEST_rmse5=5.2864 ep=4/16 (54.9s) ETA=9.0h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.2s)
+[start 184/420] random E5_multimodal seed=46
+[done 184/420] random    E5_multimodal   seed=46 val_ade5=0.7042 TEST_ade5=0.6878 TEST_rmse5=5.2609 ep=20/32 (56.7s) ETA=8.9h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 185/420] temporal E5_multimodal seed=46
+[done 185/420] temporal  E5_multimodal   seed=46 val_ade5=0.7517 TEST_ade5=0.7665 TEST_rmse5=5.7748 ep=22/34 (57.7s) ETA=8.9h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.7s)
+[start 186/420] agent E5_multimodal seed=46
+[done 186/420] agent     E5_multimodal   seed=46 val_ade5=0.7041 TEST_ade5=0.6940 TEST_rmse5=5.2941 ep=18/30 (102.1s) ETA=8.8h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 187/420] random F_full seed=46
+[done 187/420] random    F_full          seed=46 val_ade5=0.6193 TEST_ade5=0.6058 TEST_rmse5=4.2612 ep=79/80 (141.1s) ETA=8.8h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 188/420] temporal F_full seed=46
+[done 188/420] temporal  F_full          seed=46 val_ade5=0.6778 TEST_ade5=0.6829 TEST_rmse5=5.7447 ep=52/64 (107.4s) ETA=8.7h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (4.2s)
+[start 189/420] agent F_full seed=46
+[done 189/420] agent     F_full          seed=46 val_ade5=0.5925 TEST_ade5=0.5850 TEST_rmse5=4.2939 ep=79/80 (268.9s) ETA=8.8h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 190/420] random LOO_attn seed=46
+[done 190/420] random    LOO_attn        seed=46 val_ade5=0.6030 TEST_ade5=0.5914 TEST_rmse5=4.3178 ep=79/80 (131.2s) ETA=8.7h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 191/420] temporal LOO_attn seed=46
+[done 191/420] temporal  LOO_attn        seed=46 val_ade5=0.7078 TEST_ade5=0.6905 TEST_rmse5=5.7621 ep=27/39 (61.1s) ETA=8.7h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.8s)
+[start 192/420] agent LOO_attn seed=46
+[done 192/420] agent     LOO_attn        seed=46 val_ade5=0.5820 TEST_ade5=0.5739 TEST_rmse5=4.1016 ep=78/80 (250.4s) ETA=8.7h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.5s)
+[start 193/420] random LOO_gatv2 seed=46
+[done 193/420] random    LOO_gatv2       seed=46 val_ade5=0.6137 TEST_ade5=0.5999 TEST_rmse5=4.4172 ep=78/80 (137.2s) ETA=8.6h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 194/420] temporal LOO_gatv2 seed=46
+[done 194/420] temporal  LOO_gatv2       seed=46 val_ade5=0.6905 TEST_ade5=0.6741 TEST_rmse5=5.2689 ep=66/78 (126.8s) ETA=8.6h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (4.1s)
+[start 195/420] agent LOO_gatv2 seed=46
+[done 195/420] agent     LOO_gatv2       seed=46 val_ade5=0.5936 TEST_ade5=0.5884 TEST_rmse5=5.6797 ep=76/80 (260.3s) ETA=8.6h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 196/420] random LOO_clifford seed=46
+[done 196/420] random    LOO_clifford    seed=46 val_ade5=0.6185 TEST_ade5=0.6071 TEST_rmse5=5.4906 ep=78/80 (128.4s) ETA=8.5h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 197/420] temporal LOO_clifford seed=46
+[done 197/420] temporal  LOO_clifford    seed=46 val_ade5=0.6733 TEST_ade5=0.6712 TEST_rmse5=5.8895 ep=66/78 (118.3s) ETA=8.5h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.9s)
+[start 198/420] agent LOO_clifford seed=46
+[done 198/420] agent     LOO_clifford    seed=46 val_ade5=0.5842 TEST_ade5=0.5756 TEST_rmse5=4.2509 ep=79/80 (246.1s) ETA=8.5h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.5s)
+[start 199/420] random LOO_multimodal seed=46
+[done 199/420] random    LOO_multimodal  seed=46 val_ade5=1.3941 TEST_ade5=1.3623 TEST_rmse5=4.0031 ep=80/80 (139.7s) ETA=8.5h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 200/420] temporal LOO_multimodal seed=46
+[done 200/420] temporal  LOO_multimodal  seed=46 val_ade5=1.6814 TEST_ade5=1.6750 TEST_rmse5=4.9136 ep=18/30 (49.6s) ETA=8.4h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.8s)
+[start 201/420] agent LOO_multimodal seed=46
+[done 201/420] agent     LOO_multimodal  seed=46 val_ade5=1.3341 TEST_ade5=1.3149 TEST_rmse5=3.7860 ep=76/80 (266.7s) ETA=8.4h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 202/420] random BL_lstm seed=46
+[done 202/420] random    BL_lstm         seed=46 val_ade5=1.8750 TEST_ade5=1.8341 TEST_rmse5=5.8623 ep=76/80 (97.4s) ETA=8.3h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 203/420] temporal BL_lstm seed=46
+[done 203/420] temporal  BL_lstm         seed=46 val_ade5=2.5721 TEST_ade5=2.5696 TEST_rmse5=7.3921 ep=5/17 (20.0s) ETA=8.3h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.8s)
+[start 204/420] agent BL_lstm seed=46
+[done 204/420] agent     BL_lstm         seed=46 val_ade5=1.8423 TEST_ade5=1.8177 TEST_rmse5=5.7921 ep=58/70 (167.1s) ETA=8.2h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.3s)
+[start 205/420] random BL_lstm_K6 seed=46
+[done 205/420] random    BL_lstm_K6      seed=46 val_ade5=0.6970 TEST_ade5=0.6809 TEST_rmse5=6.1627 ep=80/80 (99.2s) ETA=8.2h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 206/420] temporal BL_lstm_K6 seed=46
+[done 206/420] temporal  BL_lstm_K6      seed=46 val_ade5=0.8942 TEST_ade5=0.8597 TEST_rmse5=13.1260 ep=13/25 (29.7s) ETA=8.1h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (3.7s)
+[start 207/420] agent BL_lstm_K6 seed=46
+[done 207/420] agent     BL_lstm_K6      seed=46 val_ade5=0.6770 TEST_ade5=0.6661 TEST_rmse5=6.1458 ep=78/80 (193.6s) ETA=8.1h
+[split] random seed=46 target-nodes train/val/test = 140549/30131/29753 (2.4s)
+[start 208/420] random F_canon seed=46
+[done 208/420] random    F_canon         seed=46 val_ade5=0.6543 TEST_ade5=0.6438 TEST_rmse5=4.5256 ep=74/80 (129.7s) ETA=8.1h
+[split] temporal seed=46 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 209/420] temporal F_canon seed=46
+[done 209/420] temporal  F_canon         seed=46 val_ade5=0.6447 TEST_ade5=0.6527 TEST_rmse5=4.9048 ep=73/80 (122.6s) ETA=8.0h
+[split] agent seed=46 target-nodes train/val/test = 141337/29148/29948 (4.2s)
+[start 210/420] agent F_canon seed=46
+[done 210/420] agent     F_canon         seed=46 val_ade5=0.6139 TEST_ade5=0.6043 TEST_rmse5=4.6355 ep=78/80 (248.3s) ETA=8.0h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 211/420] random B0_baseline seed=47
+[done 211/420] random    B0_baseline     seed=47 val_ade5=1.3753 TEST_ade5=1.3742 TEST_rmse5=4.0799 ep=74/80 (112.7s) ETA=8.0h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 212/420] temporal B0_baseline seed=47
+[done 212/420] temporal  B0_baseline     seed=47 val_ade5=1.6073 TEST_ade5=1.7586 TEST_rmse5=5.6340 ep=62/74 (97.8s) ETA=7.9h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.8s)
+[start 213/420] agent B0_baseline seed=47
+[done 213/420] agent     B0_baseline     seed=47 val_ade5=1.3706 TEST_ade5=1.3832 TEST_rmse5=4.1744 ep=53/65 (175.5s) ETA=7.9h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 214/420] random E1_attn seed=47
+[done 214/420] random    E1_attn         seed=47 val_ade5=1.4164 TEST_ade5=1.4215 TEST_rmse5=4.2074 ep=77/80 (123.2s) ETA=7.9h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 215/420] temporal E1_attn seed=47
+[done 215/420] temporal  E1_attn         seed=47 val_ade5=1.7520 TEST_ade5=1.7498 TEST_rmse5=5.0944 ep=18/30 (44.2s) ETA=7.8h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.9s)
+[start 216/420] agent E1_attn seed=47
+[done 216/420] agent     E1_attn         seed=47 val_ade5=1.4046 TEST_ade5=1.4038 TEST_rmse5=4.0520 ep=69/80 (235.7s) ETA=7.8h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.5s)
+[start 217/420] random E2_gatv2 seed=47
+[done 217/420] random    E2_gatv2        seed=47 val_ade5=1.3560 TEST_ade5=1.3586 TEST_rmse5=3.9955 ep=78/80 (127.2s) ETA=7.8h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 218/420] temporal E2_gatv2 seed=47
+[done 218/420] temporal  E2_gatv2        seed=47 val_ade5=1.6910 TEST_ade5=1.6669 TEST_rmse5=5.0911 ep=30/42 (63.0s) ETA=7.7h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (4.0s)
+[start 219/420] agent E2_gatv2 seed=47
+[done 219/420] agent     E2_gatv2        seed=47 val_ade5=1.3984 TEST_ade5=1.4026 TEST_rmse5=4.1587 ep=79/80 (243.9s) ETA=7.7h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 220/420] random E3_clifford seed=47
+[done 220/420] random    E3_clifford     seed=47 val_ade5=1.4648 TEST_ade5=1.4609 TEST_rmse5=4.3515 ep=80/80 (140.4s) ETA=7.6h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 221/420] temporal E3_clifford seed=47
+[done 221/420] temporal  E3_clifford     seed=47 val_ade5=1.6814 TEST_ade5=1.6642 TEST_rmse5=4.9502 ep=26/38 (63.4s) ETA=7.6h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.9s)
+[start 222/420] agent E3_clifford seed=47
+[done 222/420] agent     E3_clifford     seed=47 val_ade5=1.3513 TEST_ade5=1.3693 TEST_rmse5=4.0697 ep=56/68 (227.1s) ETA=7.6h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.5s)
+[start 223/420] random E4_integrate seed=47
+[done 223/420] random    E4_integrate    seed=47 val_ade5=1.7723 TEST_ade5=1.7691 TEST_rmse5=5.1925 ep=9/21 (37.0s) ETA=7.5h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 224/420] temporal E4_integrate seed=47
+[done 224/420] temporal  E4_integrate    seed=47 val_ade5=1.9623 TEST_ade5=1.9147 TEST_rmse5=5.6413 ep=6/18 (30.5s) ETA=7.5h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.7s)
+[start 225/420] agent E4_integrate seed=47
+[done 225/420] agent     E4_integrate    seed=47 val_ade5=1.8360 TEST_ade5=1.8321 TEST_rmse5=5.3260 ep=5/17 (58.0s) ETA=7.4h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.1s)
+[start 226/420] random E5_multimodal seed=47
+[done 226/420] random    E5_multimodal   seed=47 val_ade5=0.6628 TEST_ade5=0.6618 TEST_rmse5=5.1008 ep=30/42 (75.1s) ETA=7.3h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 227/420] temporal E5_multimodal seed=47
+[done 227/420] temporal  E5_multimodal   seed=47 val_ade5=0.6973 TEST_ade5=0.6998 TEST_rmse5=5.5860 ep=26/38 (63.6s) ETA=7.3h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (4.0s)
+[start 228/420] agent E5_multimodal seed=47
+[done 228/420] agent     E5_multimodal   seed=47 val_ade5=0.6974 TEST_ade5=0.6943 TEST_rmse5=4.9198 ep=12/24 (82.4s) ETA=7.2h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.2s)
+[start 229/420] random F_full seed=47
+[done 229/420] random    F_full          seed=47 val_ade5=0.6076 TEST_ade5=0.6052 TEST_rmse5=4.8533 ep=75/80 (142.0s) ETA=7.2h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 230/420] temporal F_full seed=47
+[done 230/420] temporal  F_full          seed=47 val_ade5=0.6794 TEST_ade5=0.7065 TEST_rmse5=5.6117 ep=62/74 (123.9s) ETA=7.2h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (4.0s)
+[start 231/420] agent F_full seed=47
+[done 231/420] agent     F_full          seed=47 val_ade5=0.5826 TEST_ade5=0.5800 TEST_rmse5=4.3182 ep=78/80 (269.4s) ETA=7.2h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 232/420] random LOO_attn seed=47
+[done 232/420] random    LOO_attn        seed=47 val_ade5=0.6106 TEST_ade5=0.6095 TEST_rmse5=4.4084 ep=80/80 (131.3s) ETA=7.1h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 233/420] temporal LOO_attn seed=47
+[done 233/420] temporal  LOO_attn        seed=47 val_ade5=0.6878 TEST_ade5=0.6846 TEST_rmse5=5.0729 ep=75/80 (124.0s) ETA=7.1h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (4.0s)
+[start 234/420] agent LOO_attn seed=47
+[done 234/420] agent     LOO_attn        seed=47 val_ade5=0.5893 TEST_ade5=0.5852 TEST_rmse5=4.4632 ep=80/80 (249.7s) ETA=7.1h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 235/420] random LOO_gatv2 seed=47
+[done 235/420] random    LOO_gatv2       seed=47 val_ade5=0.6334 TEST_ade5=0.6298 TEST_rmse5=4.6746 ep=77/80 (137.7s) ETA=7.0h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 236/420] temporal LOO_gatv2 seed=47
+[done 236/420] temporal  LOO_gatv2       seed=47 val_ade5=0.6655 TEST_ade5=0.6551 TEST_rmse5=5.1983 ep=74/80 (130.1s) ETA=7.0h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (4.1s)
+[start 237/420] agent LOO_gatv2 seed=47
+[done 237/420] agent     LOO_gatv2       seed=47 val_ade5=0.5952 TEST_ade5=0.5941 TEST_rmse5=4.4312 ep=77/80 (260.8s) ETA=7.0h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.6s)
+[start 238/420] random LOO_clifford seed=47
+[done 238/420] random    LOO_clifford    seed=47 val_ade5=0.6224 TEST_ade5=0.6184 TEST_rmse5=4.6916 ep=76/80 (128.8s) ETA=6.9h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 239/420] temporal LOO_clifford seed=47
+[done 239/420] temporal  LOO_clifford    seed=47 val_ade5=0.6439 TEST_ade5=0.6945 TEST_rmse5=5.6256 ep=79/80 (121.3s) ETA=6.9h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.9s)
+[start 240/420] agent LOO_clifford seed=47
+[done 240/420] agent     LOO_clifford    seed=47 val_ade5=0.5855 TEST_ade5=0.5848 TEST_rmse5=4.3370 ep=79/80 (246.6s) ETA=6.9h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.3s)
+[start 241/420] random LOO_multimodal seed=47
+[done 241/420] random    LOO_multimodal  seed=47 val_ade5=1.4082 TEST_ade5=1.4072 TEST_rmse5=4.1669 ep=78/80 (140.2s) ETA=6.8h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 242/420] temporal LOO_multimodal seed=47
+[done 242/420] temporal  LOO_multimodal  seed=47 val_ade5=1.6235 TEST_ade5=1.7210 TEST_rmse5=5.1360 ep=44/56 (92.6s) ETA=6.8h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.8s)
+[start 243/420] agent LOO_multimodal seed=47
+[done 243/420] agent     LOO_multimodal  seed=47 val_ade5=1.3265 TEST_ade5=1.3342 TEST_rmse5=3.9606 ep=70/80 (266.8s) ETA=6.8h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.4s)
+[start 244/420] random BL_lstm seed=47
+[done 244/420] random    BL_lstm         seed=47 val_ade5=1.8668 TEST_ade5=1.8437 TEST_rmse5=5.8686 ep=77/80 (97.4s) ETA=6.7h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 245/420] temporal BL_lstm seed=47
+[done 245/420] temporal  BL_lstm         seed=47 val_ade5=2.5064 TEST_ade5=2.4832 TEST_rmse5=7.1410 ep=6/18 (21.2s) ETA=6.7h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.8s)
+[start 246/420] agent BL_lstm seed=47
+[done 246/420] agent     BL_lstm         seed=47 val_ade5=1.8456 TEST_ade5=1.8372 TEST_rmse5=5.9140 ep=56/68 (162.3s) ETA=6.7h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.2s)
+[start 247/420] random BL_lstm_K6 seed=47
+[done 247/420] random    BL_lstm_K6      seed=47 val_ade5=0.7215 TEST_ade5=0.7102 TEST_rmse5=6.5474 ep=74/80 (99.2s) ETA=6.6h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 248/420] temporal BL_lstm_K6 seed=47
+[done 248/420] temporal  BL_lstm_K6      seed=47 val_ade5=0.9401 TEST_ade5=0.8612 TEST_rmse5=9.3640 ep=16/28 (33.0s) ETA=6.5h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.7s)
+[start 249/420] agent BL_lstm_K6 seed=47
+[done 249/420] agent     BL_lstm_K6      seed=47 val_ade5=0.6795 TEST_ade5=0.6777 TEST_rmse5=6.3470 ep=79/80 (193.7s) ETA=6.5h
+[split] random seed=47 target-nodes train/val/test = 140240/30588/29605 (2.2s)
+[start 250/420] random F_canon seed=47
+[done 250/420] random    F_canon         seed=47 val_ade5=0.6341 TEST_ade5=0.6344 TEST_rmse5=4.6050 ep=76/80 (129.7s) ETA=6.5h
+[split] temporal seed=47 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 251/420] temporal F_canon seed=47
+[done 251/420] temporal  F_canon         seed=47 val_ade5=0.6523 TEST_ade5=0.6564 TEST_rmse5=4.8574 ep=78/80 (122.9s) ETA=6.4h
+[split] agent seed=47 target-nodes train/val/test = 139987/30149/30297 (3.9s)
+[start 252/420] agent F_canon seed=47
+[done 252/420] agent     F_canon         seed=47 val_ade5=0.6160 TEST_ade5=0.6119 TEST_rmse5=4.6852 ep=80/80 (246.9s) ETA=6.4h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.4s)
+[start 253/420] random B0_baseline seed=48
+[done 253/420] random    B0_baseline     seed=48 val_ade5=1.3774 TEST_ade5=1.3760 TEST_rmse5=4.0997 ep=77/80 (111.4s) ETA=6.4h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 254/420] temporal B0_baseline seed=48
+[done 254/420] temporal  B0_baseline     seed=48 val_ade5=1.6093 TEST_ade5=1.7001 TEST_rmse5=5.3832 ep=48/60 (80.1s) ETA=6.3h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.8s)
+[start 255/420] agent B0_baseline seed=48
+[done 255/420] agent     B0_baseline     seed=48 val_ade5=1.4392 TEST_ade5=1.4068 TEST_rmse5=4.1627 ep=53/65 (175.0s) ETA=6.3h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.3s)
+[start 256/420] random E1_attn seed=48
+[done 256/420] random    E1_attn         seed=48 val_ade5=1.4036 TEST_ade5=1.4035 TEST_rmse5=4.1634 ep=78/80 (121.6s) ETA=6.3h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 257/420] temporal E1_attn seed=48
+[done 257/420] temporal  E1_attn         seed=48 val_ade5=1.6164 TEST_ade5=1.6221 TEST_rmse5=5.0028 ep=48/60 (87.1s) ETA=6.2h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.8s)
+[start 258/420] agent E1_attn seed=48
+[done 258/420] agent     E1_attn         seed=48 val_ade5=1.3769 TEST_ade5=1.3404 TEST_rmse5=3.9674 ep=80/80 (235.9s) ETA=6.2h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.3s)
+[start 259/420] random E2_gatv2 seed=48
+[done 259/420] random    E2_gatv2        seed=48 val_ade5=1.3881 TEST_ade5=1.3880 TEST_rmse5=4.1477 ep=79/80 (125.3s) ETA=6.2h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 260/420] temporal E2_gatv2 seed=48
+[done 260/420] temporal  E2_gatv2        seed=48 val_ade5=1.6340 TEST_ade5=1.8489 TEST_rmse5=5.6514 ep=73/80 (119.9s) ETA=6.1h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 261/420] agent E2_gatv2 seed=48
+[done 261/420] agent     E2_gatv2        seed=48 val_ade5=1.3775 TEST_ade5=1.3463 TEST_rmse5=3.9358 ep=80/80 (243.6s) ETA=6.1h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.4s)
+[start 262/420] random E3_clifford seed=48
+[done 262/420] random    E3_clifford     seed=48 val_ade5=1.3553 TEST_ade5=1.3527 TEST_rmse5=3.9690 ep=78/80 (138.5s) ETA=6.1h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 263/420] temporal E3_clifford seed=48
+[done 263/420] temporal  E3_clifford     seed=48 val_ade5=1.7295 TEST_ade5=1.8218 TEST_rmse5=5.5076 ep=37/49 (81.2s) ETA=6.0h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.9s)
+[start 264/420] agent E3_clifford seed=48
+[done 264/420] agent     E3_clifford     seed=48 val_ade5=1.3751 TEST_ade5=1.3414 TEST_rmse5=3.9502 ep=61/73 (243.6s) ETA=6.0h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.5s)
+[start 265/420] random E4_integrate seed=48
+[done 265/420] random    E4_integrate    seed=48 val_ade5=1.9727 TEST_ade5=1.9629 TEST_rmse5=5.4546 ep=10/22 (38.8s) ETA=5.9h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 266/420] temporal E4_integrate seed=48
+[done 266/420] temporal  E4_integrate    seed=48 val_ade5=1.9461 TEST_ade5=1.9197 TEST_rmse5=5.5616 ep=7/19 (31.8s) ETA=5.9h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.7s)
+[start 267/420] agent E4_integrate seed=48
+[done 267/420] agent     E4_integrate    seed=48 val_ade5=1.9125 TEST_ade5=1.8640 TEST_rmse5=5.3421 ep=5/17 (57.8s) ETA=5.8h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.1s)
+[start 268/420] random E5_multimodal seed=48
+[done 268/420] random    E5_multimodal   seed=48 val_ade5=0.6585 TEST_ade5=0.6572 TEST_rmse5=4.6492 ep=34/46 (81.2s) ETA=5.8h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 269/420] temporal E5_multimodal seed=48
+[done 269/420] temporal  E5_multimodal   seed=48 val_ade5=0.7106 TEST_ade5=0.7138 TEST_rmse5=5.6315 ep=22/34 (57.5s) ETA=5.7h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 270/420] agent E5_multimodal seed=48
+[done 270/420] agent     E5_multimodal   seed=48 val_ade5=0.6803 TEST_ade5=0.6579 TEST_rmse5=4.7278 ep=20/32 (108.7s) ETA=5.7h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.3s)
+[start 271/420] random F_full seed=48
+[done 271/420] random    F_full          seed=48 val_ade5=0.6028 TEST_ade5=0.5997 TEST_rmse5=4.3472 ep=78/80 (140.4s) ETA=5.7h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 272/420] temporal F_full seed=48
+[done 272/420] temporal  F_full          seed=48 val_ade5=0.6557 TEST_ade5=0.6775 TEST_rmse5=5.8348 ep=60/72 (120.6s) ETA=5.6h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 273/420] agent F_full seed=48
+[done 273/420] agent     F_full          seed=48 val_ade5=0.5977 TEST_ade5=0.5784 TEST_rmse5=4.1885 ep=74/80 (268.5s) ETA=5.6h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.4s)
+[start 274/420] random LOO_attn seed=48
+[done 274/420] random    LOO_attn        seed=48 val_ade5=0.5882 TEST_ade5=0.5865 TEST_rmse5=4.2064 ep=79/80 (129.5s) ETA=5.6h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 275/420] temporal LOO_attn seed=48
+[done 275/420] temporal  LOO_attn        seed=48 val_ade5=0.6747 TEST_ade5=0.6750 TEST_rmse5=5.5712 ep=60/72 (111.5s) ETA=5.5h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 276/420] agent LOO_attn seed=48
+[done 276/420] agent     LOO_attn        seed=48 val_ade5=0.5850 TEST_ade5=0.5675 TEST_rmse5=4.2603 ep=78/80 (249.5s) ETA=5.5h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.4s)
+[start 277/420] random LOO_gatv2 seed=48
+[done 277/420] random    LOO_gatv2       seed=48 val_ade5=0.6056 TEST_ade5=0.6025 TEST_rmse5=4.5817 ep=78/80 (135.7s) ETA=5.5h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 278/420] temporal LOO_gatv2 seed=48
+[done 278/420] temporal  LOO_gatv2       seed=48 val_ade5=0.6609 TEST_ade5=0.6475 TEST_rmse5=5.3052 ep=66/78 (126.7s) ETA=5.4h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 279/420] agent LOO_gatv2 seed=48
+[done 279/420] agent     LOO_gatv2       seed=48 val_ade5=0.5971 TEST_ade5=0.5766 TEST_rmse5=4.2225 ep=79/80 (261.5s) ETA=5.4h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.5s)
+[start 280/420] random LOO_clifford seed=48
+[done 280/420] random    LOO_clifford    seed=48 val_ade5=0.6102 TEST_ade5=0.6079 TEST_rmse5=4.9844 ep=78/80 (126.7s) ETA=5.4h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 281/420] temporal LOO_clifford seed=48
+[done 281/420] temporal  LOO_clifford    seed=48 val_ade5=0.6917 TEST_ade5=0.6866 TEST_rmse5=5.7536 ep=57/69 (104.6s) ETA=5.3h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.1s)
+[start 282/420] agent LOO_clifford seed=48
+[done 282/420] agent     LOO_clifford    seed=48 val_ade5=0.5948 TEST_ade5=0.5752 TEST_rmse5=4.2677 ep=79/80 (246.4s) ETA=5.3h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.5s)
+[start 283/420] random LOO_multimodal seed=48
+[done 283/420] random    LOO_multimodal  seed=48 val_ade5=1.3571 TEST_ade5=1.3544 TEST_rmse5=3.9956 ep=77/80 (138.3s) ETA=5.3h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 284/420] temporal LOO_multimodal seed=48
+[done 284/420] temporal  LOO_multimodal  seed=48 val_ade5=1.7334 TEST_ade5=1.7451 TEST_rmse5=4.9893 ep=18/30 (49.6s) ETA=5.2h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (4.0s)
+[start 285/420] agent LOO_multimodal seed=48
+[done 285/420] agent     LOO_multimodal  seed=48 val_ade5=1.3985 TEST_ade5=1.3670 TEST_rmse5=3.9985 ep=77/80 (266.4s) ETA=5.2h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.4s)
+[start 286/420] random BL_lstm seed=48
+[done 286/420] random    BL_lstm         seed=48 val_ade5=1.8460 TEST_ade5=1.8638 TEST_rmse5=6.0325 ep=80/80 (96.9s) ETA=5.1h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 287/420] temporal BL_lstm seed=48
+[done 287/420] temporal  BL_lstm         seed=48 val_ade5=2.6432 TEST_ade5=2.5816 TEST_rmse5=7.6164 ep=7/19 (22.3s) ETA=5.1h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.7s)
+[start 288/420] agent BL_lstm seed=48
+[done 288/420] agent     BL_lstm         seed=48 val_ade5=1.8285 TEST_ade5=1.8214 TEST_rmse5=5.8570 ep=68/80 (190.6s) ETA=5.1h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.2s)
+[start 289/420] random BL_lstm_K6 seed=48
+[done 289/420] random    BL_lstm_K6      seed=48 val_ade5=0.6851 TEST_ade5=0.6895 TEST_rmse5=6.3628 ep=78/80 (98.5s) ETA=5.0h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 290/420] temporal BL_lstm_K6 seed=48
+[done 290/420] temporal  BL_lstm_K6      seed=48 val_ade5=0.9157 TEST_ade5=1.0218 TEST_rmse5=10.4808 ep=27/39 (46.1s) ETA=5.0h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.7s)
+[start 291/420] agent BL_lstm_K6 seed=48
+[done 291/420] agent     BL_lstm_K6      seed=48 val_ade5=0.6850 TEST_ade5=0.6677 TEST_rmse5=6.2282 ep=74/80 (193.2s) ETA=4.9h
+[split] random seed=48 target-nodes train/val/test = 140043/29607/30783 (2.3s)
+[start 292/420] random F_canon seed=48
+[done 292/420] random    F_canon         seed=48 val_ade5=0.6255 TEST_ade5=0.6248 TEST_rmse5=4.5697 ep=80/80 (128.0s) ETA=4.9h
+[split] temporal seed=48 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 293/420] temporal F_canon seed=48
+[done 293/420] temporal  F_canon         seed=48 val_ade5=0.6862 TEST_ade5=0.6924 TEST_rmse5=5.0004 ep=79/80 (122.4s) ETA=4.9h
+[split] agent seed=48 target-nodes train/val/test = 141472/29294/29667 (3.7s)
+[start 294/420] agent F_canon seed=48
+[done 294/420] agent     F_canon         seed=48 val_ade5=0.6346 TEST_ade5=0.6162 TEST_rmse5=4.6699 ep=78/80 (248.4s) ETA=4.8h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 295/420] random B0_baseline seed=49
+[done 295/420] random    B0_baseline     seed=49 val_ade5=1.3565 TEST_ade5=1.3397 TEST_rmse5=3.9854 ep=72/80 (110.9s) ETA=4.8h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 296/420] temporal B0_baseline seed=49
+[done 296/420] temporal  B0_baseline     seed=49 val_ade5=1.6224 TEST_ade5=1.6449 TEST_rmse5=5.1317 ep=38/50 (66.8s) ETA=4.7h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 297/420] agent B0_baseline seed=49
+[done 297/420] agent     B0_baseline     seed=49 val_ade5=1.3820 TEST_ade5=1.4024 TEST_rmse5=4.2391 ep=53/65 (174.8s) ETA=4.7h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.3s)
+[start 298/420] random E1_attn seed=49
+[done 298/420] random    E1_attn         seed=49 val_ade5=1.4161 TEST_ade5=1.4031 TEST_rmse5=4.1506 ep=79/80 (121.5s) ETA=4.7h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 299/420] temporal E1_attn seed=49
+[done 299/420] temporal  E1_attn         seed=49 val_ade5=1.6652 TEST_ade5=1.8363 TEST_rmse5=5.5896 ep=48/60 (87.2s) ETA=4.6h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (4.1s)
+[start 300/420] agent E1_attn seed=49
+[done 300/420] agent     E1_attn         seed=49 val_ade5=1.3706 TEST_ade5=1.3875 TEST_rmse5=4.1679 ep=67/79 (232.1s) ETA=4.6h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.3s)
+[start 301/420] random E2_gatv2 seed=49
+[done 301/420] random    E2_gatv2        seed=49 val_ade5=1.3627 TEST_ade5=1.3502 TEST_rmse5=4.0225 ep=79/80 (124.9s) ETA=4.6h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 302/420] temporal E2_gatv2 seed=49
+[done 302/420] temporal  E2_gatv2        seed=49 val_ade5=1.6382 TEST_ade5=1.6482 TEST_rmse5=4.9520 ep=42/54 (81.3s) ETA=4.5h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 303/420] agent E2_gatv2 seed=49
+[done 303/420] agent     E2_gatv2        seed=49 val_ade5=1.3953 TEST_ade5=1.4155 TEST_rmse5=4.2526 ep=72/80 (243.8s) ETA=4.5h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 304/420] random E3_clifford seed=49
+[done 304/420] random    E3_clifford     seed=49 val_ade5=1.3057 TEST_ade5=1.2933 TEST_rmse5=3.7447 ep=79/80 (137.5s) ETA=4.5h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 305/420] temporal E3_clifford seed=49
+[done 305/420] temporal  E3_clifford     seed=49 val_ade5=1.6495 TEST_ade5=1.8843 TEST_rmse5=5.6717 ep=57/69 (114.1s) ETA=4.4h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (4.1s)
+[start 306/420] agent E3_clifford seed=49
+[done 306/420] agent     E3_clifford     seed=49 val_ade5=1.3476 TEST_ade5=1.3646 TEST_rmse5=4.0847 ep=62/74 (246.7s) ETA=4.4h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 307/420] random E4_integrate seed=49
+[done 307/420] random    E4_integrate    seed=49 val_ade5=1.7882 TEST_ade5=1.7742 TEST_rmse5=5.0725 ep=13/25 (43.3s) ETA=4.3h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 308/420] temporal E4_integrate seed=49
+[done 308/420] temporal  E4_integrate    seed=49 val_ade5=1.8922 TEST_ade5=1.8871 TEST_rmse5=5.4224 ep=6/18 (30.1s) ETA=4.3h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.7s)
+[start 309/420] agent E4_integrate seed=49
+[done 309/420] agent     E4_integrate    seed=49 val_ade5=1.8402 TEST_ade5=1.8786 TEST_rmse5=5.4593 ep=7/19 (64.2s) ETA=4.2h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.2s)
+[start 310/420] random E5_multimodal seed=49
+[done 310/420] random    E5_multimodal   seed=49 val_ade5=0.7071 TEST_ade5=0.7027 TEST_rmse5=5.2127 ep=12/24 (42.3s) ETA=4.2h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 311/420] temporal E5_multimodal seed=49
+[done 311/420] temporal  E5_multimodal   seed=49 val_ade5=0.7424 TEST_ade5=0.7502 TEST_rmse5=5.8637 ep=15/27 (45.1s) ETA=4.1h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 312/420] agent E5_multimodal seed=49
+[done 312/420] agent     E5_multimodal   seed=49 val_ade5=0.7341 TEST_ade5=0.7460 TEST_rmse5=5.3292 ep=14/26 (88.8s) ETA=4.1h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.3s)
+[start 313/420] random F_full seed=49
+[done 313/420] random    F_full          seed=49 val_ade5=0.5935 TEST_ade5=0.5905 TEST_rmse5=4.2499 ep=79/80 (139.5s) ETA=4.1h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 314/420] temporal F_full seed=49
+[done 314/420] temporal  F_full          seed=49 val_ade5=0.6687 TEST_ade5=0.6944 TEST_rmse5=5.4616 ep=56/68 (113.9s) ETA=4.0h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.7s)
+[start 315/420] agent F_full seed=49
+[done 315/420] agent     F_full          seed=49 val_ade5=0.5888 TEST_ade5=0.6027 TEST_rmse5=4.4658 ep=80/80 (268.7s) ETA=4.0h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 316/420] random LOO_attn seed=49
+[done 316/420] random    LOO_attn        seed=49 val_ade5=0.5775 TEST_ade5=0.5726 TEST_rmse5=4.3757 ep=80/80 (130.0s) ETA=4.0h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 317/420] temporal LOO_attn seed=49
+[done 317/420] temporal  LOO_attn        seed=49 val_ade5=0.6914 TEST_ade5=0.7096 TEST_rmse5=5.1686 ep=48/60 (92.9s) ETA=3.9h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 318/420] agent LOO_attn seed=49
+[done 318/420] agent     LOO_attn        seed=49 val_ade5=0.5867 TEST_ade5=0.5989 TEST_rmse5=4.3893 ep=77/80 (249.5s) ETA=3.9h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 319/420] random LOO_gatv2 seed=49
+[done 319/420] random    LOO_gatv2       seed=49 val_ade5=0.5883 TEST_ade5=0.5855 TEST_rmse5=4.3282 ep=78/80 (136.2s) ETA=3.9h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 320/420] temporal LOO_gatv2 seed=49
+[done 320/420] temporal  LOO_gatv2       seed=49 val_ade5=0.6539 TEST_ade5=0.6642 TEST_rmse5=5.7661 ep=75/80 (130.0s) ETA=3.8h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 321/420] agent LOO_gatv2 seed=49
+[done 321/420] agent     LOO_gatv2       seed=49 val_ade5=0.5847 TEST_ade5=0.5958 TEST_rmse5=4.3254 ep=79/80 (260.4s) ETA=3.8h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 322/420] random LOO_clifford seed=49
+[done 322/420] random    LOO_clifford    seed=49 val_ade5=0.6049 TEST_ade5=0.6001 TEST_rmse5=4.5274 ep=80/80 (126.3s) ETA=3.8h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 323/420] temporal LOO_clifford seed=49
+[done 323/420] temporal  LOO_clifford    seed=49 val_ade5=0.6653 TEST_ade5=0.6794 TEST_rmse5=5.5727 ep=80/80 (121.4s) ETA=3.7h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 324/420] agent LOO_clifford seed=49
+[done 324/420] agent     LOO_clifford    seed=49 val_ade5=0.5844 TEST_ade5=0.5947 TEST_rmse5=4.5140 ep=79/80 (245.5s) ETA=3.7h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.4s)
+[start 325/420] random LOO_multimodal seed=49
+[done 325/420] random    LOO_multimodal  seed=49 val_ade5=1.3484 TEST_ade5=1.3351 TEST_rmse5=3.9135 ep=80/80 (136.7s) ETA=3.6h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 326/420] temporal LOO_multimodal seed=49
+[done 326/420] temporal  LOO_multimodal  seed=49 val_ade5=1.6512 TEST_ade5=1.9172 TEST_rmse5=5.7996 ep=67/79 (130.3s) ETA=3.6h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (4.0s)
+[start 327/420] agent LOO_multimodal seed=49
+[done 327/420] agent     LOO_multimodal  seed=49 val_ade5=1.3587 TEST_ade5=1.3719 TEST_rmse5=4.1003 ep=62/74 (246.3s) ETA=3.6h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.5s)
+[start 328/420] random BL_lstm seed=49
+[done 328/420] random    BL_lstm         seed=49 val_ade5=1.8108 TEST_ade5=1.8245 TEST_rmse5=5.8938 ep=79/80 (96.6s) ETA=3.5h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 329/420] temporal BL_lstm seed=49
+[done 329/420] temporal  BL_lstm         seed=49 val_ade5=2.7354 TEST_ade5=3.0608 TEST_rmse5=8.2840 ep=5/17 (19.9s) ETA=3.5h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 330/420] agent BL_lstm seed=49
+[done 330/420] agent     BL_lstm         seed=49 val_ade5=1.8625 TEST_ade5=1.8967 TEST_rmse5=6.1351 ep=58/70 (166.8s) ETA=3.5h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.3s)
+[start 331/420] random BL_lstm_K6 seed=49
+[done 331/420] random    BL_lstm_K6      seed=49 val_ade5=0.6834 TEST_ade5=0.6794 TEST_rmse5=7.8804 ep=78/80 (98.0s) ETA=3.4h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 332/420] temporal BL_lstm_K6 seed=49
+[done 332/420] temporal  BL_lstm_K6      seed=49 val_ade5=0.8756 TEST_ade5=0.8219 TEST_rmse5=7.8558 ep=13/25 (29.6s) ETA=3.4h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (4.1s)
+[start 333/420] agent BL_lstm_K6 seed=49
+[done 333/420] agent     BL_lstm_K6      seed=49 val_ade5=0.6766 TEST_ade5=0.6910 TEST_rmse5=6.5043 ep=78/80 (193.4s) ETA=3.3h
+[split] random seed=49 target-nodes train/val/test = 139378/30094/30961 (2.3s)
+[start 334/420] random F_canon seed=49
+[done 334/420] random    F_canon         seed=49 val_ade5=0.6105 TEST_ade5=0.6064 TEST_rmse5=4.9254 ep=76/80 (128.2s) ETA=3.3h
+[split] temporal seed=49 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 335/420] temporal F_canon seed=49
+[done 335/420] temporal  F_canon         seed=49 val_ade5=0.6515 TEST_ade5=0.6700 TEST_rmse5=4.9881 ep=73/80 (122.5s) ETA=3.3h
+[split] agent seed=49 target-nodes train/val/test = 140434/29370/30629 (3.8s)
+[start 336/420] agent F_canon seed=49
+[done 336/420] agent     F_canon         seed=49 val_ade5=0.6066 TEST_ade5=0.6147 TEST_rmse5=4.5688 ep=76/80 (247.2s) ETA=3.2h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.5s)
+[start 337/420] random B0_baseline seed=50
+[done 337/420] random    B0_baseline     seed=50 val_ade5=1.3627 TEST_ade5=1.3724 TEST_rmse5=4.0867 ep=74/80 (111.8s) ETA=3.2h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 338/420] temporal B0_baseline seed=50
+[done 338/420] temporal  B0_baseline     seed=50 val_ade5=1.6144 TEST_ade5=1.6251 TEST_rmse5=5.1327 ep=42/54 (71.5s) ETA=3.1h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (4.1s)
+[start 339/420] agent B0_baseline seed=50
+[done 339/420] agent     B0_baseline     seed=50 val_ade5=1.4109 TEST_ade5=1.3700 TEST_rmse5=4.0431 ep=61/73 (196.1s) ETA=3.1h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.2s)
+[start 340/420] random E1_attn seed=50
+[done 340/420] random    E1_attn         seed=50 val_ade5=1.3725 TEST_ade5=1.3861 TEST_rmse5=4.1004 ep=77/80 (121.7s) ETA=3.1h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 341/420] temporal E1_attn seed=50
+[done 341/420] temporal  E1_attn         seed=50 val_ade5=1.7261 TEST_ade5=1.7142 TEST_rmse5=5.4079 ep=52/64 (93.4s) ETA=3.0h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.9s)
+[start 342/420] agent E1_attn seed=50
+[done 342/420] agent     E1_attn         seed=50 val_ade5=1.4042 TEST_ade5=1.3669 TEST_rmse5=4.0372 ep=80/80 (235.9s) ETA=3.0h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.4s)
+[start 343/420] random E2_gatv2 seed=50
+[done 343/420] random    E2_gatv2        seed=50 val_ade5=1.4041 TEST_ade5=1.4165 TEST_rmse5=4.1787 ep=78/80 (126.4s) ETA=3.0h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 344/420] temporal E2_gatv2 seed=50
+[done 344/420] temporal  E2_gatv2        seed=50 val_ade5=1.6954 TEST_ade5=1.8766 TEST_rmse5=5.5547 ep=56/68 (102.1s) ETA=2.9h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.9s)
+[start 345/420] agent E2_gatv2 seed=50
+[done 345/420] agent     E2_gatv2        seed=50 val_ade5=1.3758 TEST_ade5=1.3397 TEST_rmse5=3.9104 ep=77/80 (243.2s) ETA=2.9h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.5s)
+[start 346/420] random E3_clifford seed=50
+[done 346/420] random    E3_clifford     seed=50 val_ade5=1.3346 TEST_ade5=1.3474 TEST_rmse5=3.9338 ep=80/80 (139.5s) ETA=2.8h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 347/420] temporal E3_clifford seed=50
+[done 347/420] temporal  E3_clifford     seed=50 val_ade5=1.6326 TEST_ade5=1.9014 TEST_rmse5=5.9222 ep=64/76 (125.8s) ETA=2.8h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.8s)
+[start 348/420] agent E3_clifford seed=50
+[done 348/420] agent     E3_clifford     seed=50 val_ade5=1.3885 TEST_ade5=1.3469 TEST_rmse5=3.8931 ep=66/78 (259.1s) ETA=2.8h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.3s)
+[start 349/420] random E4_integrate seed=50
+[done 349/420] random    E4_integrate    seed=50 val_ade5=1.8648 TEST_ade5=1.8642 TEST_rmse5=5.3879 ep=5/17 (30.2s) ETA=2.7h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 350/420] temporal E4_integrate seed=50
+[done 350/420] temporal  E4_integrate    seed=50 val_ade5=1.9863 TEST_ade5=1.9371 TEST_rmse5=5.5868 ep=7/19 (31.7s) ETA=2.7h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.8s)
+[start 351/420] agent E4_integrate seed=50
+[done 351/420] agent     E4_integrate    seed=50 val_ade5=1.7807 TEST_ade5=1.7358 TEST_rmse5=5.0744 ep=7/19 (64.1s) ETA=2.6h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.3s)
+[start 352/420] random E5_multimodal seed=50
+[done 352/420] random    E5_multimodal   seed=50 val_ade5=0.6798 TEST_ade5=0.6869 TEST_rmse5=5.0439 ep=18/30 (53.3s) ETA=2.6h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 353/420] temporal E5_multimodal seed=50
+[done 353/420] temporal  E5_multimodal   seed=50 val_ade5=0.7226 TEST_ade5=0.7551 TEST_rmse5=5.9748 ep=22/34 (57.3s) ETA=2.6h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.7s)
+[start 354/420] agent E5_multimodal seed=50
+[done 354/420] agent     E5_multimodal   seed=50 val_ade5=0.7061 TEST_ade5=0.6884 TEST_rmse5=4.9581 ep=15/27 (91.7s) ETA=2.5h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.2s)
+[start 355/420] random F_full seed=50
+[done 355/420] random    F_full          seed=50 val_ade5=0.6158 TEST_ade5=0.6212 TEST_rmse5=4.3819 ep=77/80 (141.1s) ETA=2.5h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 356/420] temporal F_full seed=50
+[done 356/420] temporal  F_full          seed=50 val_ade5=0.6888 TEST_ade5=0.7011 TEST_rmse5=5.8891 ep=54/66 (110.3s) ETA=2.4h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.6s)
+[start 357/420] agent F_full seed=50
+[done 357/420] agent     F_full          seed=50 val_ade5=0.5801 TEST_ade5=0.5658 TEST_rmse5=4.4131 ep=80/80 (268.9s) ETA=2.4h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.3s)
+[start 358/420] random LOO_attn seed=50
+[done 358/420] random    LOO_attn        seed=50 val_ade5=0.5855 TEST_ade5=0.5891 TEST_rmse5=4.3156 ep=80/80 (130.8s) ETA=2.4h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 359/420] temporal LOO_attn seed=50
+[done 359/420] temporal  LOO_attn        seed=50 val_ade5=0.6760 TEST_ade5=0.6901 TEST_rmse5=6.4017 ep=44/56 (86.8s) ETA=2.3h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.8s)
+[start 360/420] agent LOO_attn seed=50
+[done 360/420] agent     LOO_attn        seed=50 val_ade5=0.5763 TEST_ade5=0.5629 TEST_rmse5=4.1504 ep=80/80 (249.6s) ETA=2.3h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.5s)
+[start 361/420] random LOO_gatv2 seed=50
+[done 361/420] random    LOO_gatv2       seed=50 val_ade5=0.6183 TEST_ade5=0.6227 TEST_rmse5=4.7064 ep=80/80 (136.8s) ETA=2.3h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 362/420] temporal LOO_gatv2 seed=50
+[done 362/420] temporal  LOO_gatv2       seed=50 val_ade5=0.6521 TEST_ade5=0.6486 TEST_rmse5=5.3898 ep=74/80 (129.7s) ETA=2.2h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (4.2s)
+[start 363/420] agent LOO_gatv2 seed=50
+[done 363/420] agent     LOO_gatv2       seed=50 val_ade5=0.5882 TEST_ade5=0.5741 TEST_rmse5=4.1528 ep=75/80 (259.7s) ETA=2.2h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.4s)
+[start 364/420] random LOO_clifford seed=50
+[done 364/420] random    LOO_clifford    seed=50 val_ade5=0.5920 TEST_ade5=0.5953 TEST_rmse5=4.4332 ep=78/80 (127.8s) ETA=2.1h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.1s)
+[start 365/420] temporal LOO_clifford seed=50
+[done 365/420] temporal  LOO_clifford    seed=50 val_ade5=0.6566 TEST_ade5=0.6653 TEST_rmse5=5.4130 ep=56/68 (103.4s) ETA=2.1h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (4.1s)
+[start 366/420] agent LOO_clifford seed=50
+[done 366/420] agent     LOO_clifford    seed=50 val_ade5=0.5932 TEST_ade5=0.5791 TEST_rmse5=4.4079 ep=79/80 (246.3s) ETA=2.1h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.5s)
+[start 367/420] random LOO_multimodal seed=50
+[done 367/420] random    LOO_multimodal  seed=50 val_ade5=1.3766 TEST_ade5=1.3885 TEST_rmse5=4.0806 ep=79/80 (139.3s) ETA=2.0h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 368/420] temporal LOO_multimodal seed=50
+[done 368/420] temporal  LOO_multimodal  seed=50 val_ade5=1.6435 TEST_ade5=1.8262 TEST_rmse5=5.6710 ep=51/63 (104.1s) ETA=2.0h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (4.0s)
+[start 369/420] agent LOO_multimodal seed=50
+[done 369/420] agent     LOO_multimodal  seed=50 val_ade5=1.3858 TEST_ade5=1.3456 TEST_rmse5=3.9419 ep=69/80 (267.3s) ETA=2.0h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.3s)
+[start 370/420] random BL_lstm seed=50
+[done 370/420] random    BL_lstm         seed=50 val_ade5=1.8407 TEST_ade5=1.8471 TEST_rmse5=5.9406 ep=74/80 (97.2s) ETA=1.9h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 371/420] temporal BL_lstm seed=50
+[done 371/420] temporal  BL_lstm         seed=50 val_ade5=2.5029 TEST_ade5=2.3954 TEST_rmse5=7.0651 ep=8/20 (23.6s) ETA=1.9h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.8s)
+[start 372/420] agent BL_lstm seed=50
+[done 372/420] agent     BL_lstm         seed=50 val_ade5=1.8576 TEST_ade5=1.8225 TEST_rmse5=5.8272 ep=61/73 (174.4s) ETA=1.8h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.2s)
+[start 373/420] random BL_lstm_K6 seed=50
+[done 373/420] random    BL_lstm_K6      seed=50 val_ade5=0.6946 TEST_ade5=0.7000 TEST_rmse5=6.4429 ep=74/80 (98.9s) ETA=1.8h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 374/420] temporal BL_lstm_K6 seed=50
+[done 374/420] temporal  BL_lstm_K6      seed=50 val_ade5=0.9641 TEST_ade5=0.8794 TEST_rmse5=8.9104 ep=13/25 (29.7s) ETA=1.8h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.7s)
+[start 375/420] agent BL_lstm_K6 seed=50
+[done 375/420] agent     BL_lstm_K6      seed=50 val_ade5=0.6870 TEST_ade5=0.6699 TEST_rmse5=6.2088 ep=78/80 (193.6s) ETA=1.7h
+[split] random seed=50 target-nodes train/val/test = 140372/30318/29743 (2.5s)
+[start 376/420] random F_canon seed=50
+[done 376/420] random    F_canon         seed=50 val_ade5=0.6235 TEST_ade5=0.6246 TEST_rmse5=4.6510 ep=77/80 (128.9s) ETA=1.7h
+[split] temporal seed=50 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 377/420] temporal F_canon seed=50
+[done 377/420] temporal  F_canon         seed=50 val_ade5=0.6514 TEST_ade5=0.6681 TEST_rmse5=5.1982 ep=78/80 (122.8s) ETA=1.6h
+[split] agent seed=50 target-nodes train/val/test = 139211/30797/30425 (3.8s)
+[start 378/420] agent F_canon seed=50
+[done 378/420] agent     F_canon         seed=50 val_ade5=0.6088 TEST_ade5=0.5934 TEST_rmse5=4.4298 ep=79/80 (248.0s) ETA=1.6h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 379/420] random B0_baseline seed=51
+[done 379/420] random    B0_baseline     seed=51 val_ade5=1.4023 TEST_ade5=1.4086 TEST_rmse5=4.2282 ep=60/72 (100.2s) ETA=1.6h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 380/420] temporal B0_baseline seed=51
+[done 380/420] temporal  B0_baseline     seed=51 val_ade5=1.6913 TEST_ade5=1.6449 TEST_rmse5=5.0507 ep=22/34 (44.8s) ETA=1.5h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (4.0s)
+[start 381/420] agent B0_baseline seed=51
+[done 381/420] agent     B0_baseline     seed=51 val_ade5=1.3742 TEST_ade5=1.3533 TEST_rmse5=4.0350 ep=56/68 (184.7s) ETA=1.5h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.3s)
+[start 382/420] random E1_attn seed=51
+[done 382/420] random    E1_attn         seed=51 val_ade5=1.3802 TEST_ade5=1.3839 TEST_rmse5=4.0886 ep=80/80 (121.3s) ETA=1.5h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 383/420] temporal E1_attn seed=51
+[done 383/420] temporal  E1_attn         seed=51 val_ade5=1.6080 TEST_ade5=1.6735 TEST_rmse5=5.1897 ep=80/80 (116.0s) ETA=1.4h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.7s)
+[start 384/420] agent E1_attn seed=51
+[done 384/420] agent     E1_attn         seed=51 val_ade5=1.3572 TEST_ade5=1.3339 TEST_rmse5=3.9078 ep=70/80 (236.7s) ETA=1.4h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 385/420] random E2_gatv2 seed=51
+[done 385/420] random    E2_gatv2        seed=51 val_ade5=1.3775 TEST_ade5=1.3766 TEST_rmse5=4.0691 ep=80/80 (125.5s) ETA=1.3h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 386/420] temporal E2_gatv2 seed=51
+[done 386/420] temporal  E2_gatv2        seed=51 val_ade5=1.6492 TEST_ade5=1.7789 TEST_rmse5=5.5932 ep=58/70 (105.0s) ETA=1.3h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (4.0s)
+[start 387/420] agent E2_gatv2 seed=51
+[done 387/420] agent     E2_gatv2        seed=51 val_ade5=1.3436 TEST_ade5=1.3311 TEST_rmse5=3.8594 ep=71/80 (243.9s) ETA=1.3h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.3s)
+[start 388/420] random E3_clifford seed=51
+[done 388/420] random    E3_clifford     seed=51 val_ade5=1.3398 TEST_ade5=1.3415 TEST_rmse5=3.9283 ep=80/80 (138.4s) ETA=1.2h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 389/420] temporal E3_clifford seed=51
+[done 389/420] temporal  E3_clifford     seed=51 val_ade5=1.6708 TEST_ade5=1.6509 TEST_rmse5=4.9793 ep=25/37 (61.6s) ETA=1.2h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (4.1s)
+[start 390/420] agent E3_clifford seed=51
+[done 390/420] agent     E3_clifford     seed=51 val_ade5=1.3560 TEST_ade5=1.3371 TEST_rmse5=3.8762 ep=77/80 (272.0s) ETA=1.2h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (3.0s)
+[start 391/420] random E4_integrate seed=51
+[done 391/420] random    E4_integrate    seed=51 val_ade5=2.4702 TEST_ade5=2.4554 TEST_rmse5=6.4125 ep=13/25 (44.4s) ETA=1.1h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 392/420] temporal E4_integrate seed=51
+[done 392/420] temporal  E4_integrate    seed=51 val_ade5=1.8933 TEST_ade5=1.8700 TEST_rmse5=5.4679 ep=6/18 (30.8s) ETA=1.1h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (5.1s)
+[start 393/420] agent E4_integrate seed=51
+[done 393/420] agent     E4_integrate    seed=51 val_ade5=1.9389 TEST_ade5=1.9104 TEST_rmse5=5.4840 ep=3/15 (52.7s) ETA=1.0h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.2s)
+[start 394/420] random E5_multimodal seed=51
+[done 394/420] random    E5_multimodal   seed=51 val_ade5=0.6739 TEST_ade5=0.6702 TEST_rmse5=4.7356 ep=28/40 (71.6s) ETA=1.0h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 395/420] temporal E5_multimodal seed=51
+[done 395/420] temporal  E5_multimodal   seed=51 val_ade5=0.7487 TEST_ade5=0.7633 TEST_rmse5=6.4793 ep=15/27 (45.9s) ETA=1.0h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.9s)
+[start 396/420] agent E5_multimodal seed=51
+[done 396/420] agent     E5_multimodal   seed=51 val_ade5=0.6881 TEST_ade5=0.6800 TEST_rmse5=5.2941 ep=21/33 (115.6s) ETA=0.9h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.3s)
+[start 397/420] random F_full seed=51
+[done 397/420] random    F_full          seed=51 val_ade5=0.6241 TEST_ade5=0.6217 TEST_rmse5=4.5834 ep=78/80 (142.1s) ETA=0.9h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 398/420] temporal F_full seed=51
+[done 398/420] temporal  F_full          seed=51 val_ade5=0.6860 TEST_ade5=0.7056 TEST_rmse5=5.1194 ep=51/63 (106.6s) ETA=0.8h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (4.3s)
+[start 399/420] agent F_full seed=51
+[done 399/420] agent     F_full          seed=51 val_ade5=0.5866 TEST_ade5=0.5804 TEST_rmse5=5.0138 ep=74/80 (272.0s) ETA=0.8h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 400/420] random LOO_attn seed=51
+[done 400/420] random    LOO_attn        seed=51 val_ade5=0.6031 TEST_ade5=0.6037 TEST_rmse5=4.3754 ep=80/80 (129.1s) ETA=0.8h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 401/420] temporal LOO_attn seed=51
+[done 401/420] temporal  LOO_attn        seed=51 val_ade5=0.6652 TEST_ade5=0.6757 TEST_rmse5=5.4692 ep=66/78 (121.9s) ETA=0.7h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (5.2s)
+[start 402/420] agent LOO_attn seed=51
+[done 402/420] agent     LOO_attn        seed=51 val_ade5=0.5802 TEST_ade5=0.5719 TEST_rmse5=4.0869 ep=77/80 (253.4s) ETA=0.7h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 403/420] random LOO_gatv2 seed=51
+[done 403/420] random    LOO_gatv2       seed=51 val_ade5=0.6004 TEST_ade5=0.6007 TEST_rmse5=4.4940 ep=79/80 (135.4s) ETA=0.7h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 404/420] temporal LOO_gatv2 seed=51
+[done 404/420] temporal  LOO_gatv2       seed=51 val_ade5=0.6856 TEST_ade5=0.6695 TEST_rmse5=5.8058 ep=50/62 (100.6s) ETA=0.6h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (4.0s)
+[start 405/420] agent LOO_gatv2 seed=51
+[done 405/420] agent     LOO_gatv2       seed=51 val_ade5=0.5780 TEST_ade5=0.5714 TEST_rmse5=4.2050 ep=79/80 (259.5s) ETA=0.6h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 406/420] random LOO_clifford seed=51
+[done 406/420] random    LOO_clifford    seed=51 val_ade5=0.6149 TEST_ade5=0.6140 TEST_rmse5=4.4994 ep=77/80 (126.9s) ETA=0.5h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 407/420] temporal LOO_clifford seed=51
+[done 407/420] temporal  LOO_clifford    seed=51 val_ade5=0.6691 TEST_ade5=0.6906 TEST_rmse5=6.0282 ep=68/80 (121.1s) ETA=0.5h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.9s)
+[start 408/420] agent LOO_clifford seed=51
+[done 408/420] agent     LOO_clifford    seed=51 val_ade5=0.5781 TEST_ade5=0.5710 TEST_rmse5=4.2028 ep=80/80 (247.5s) ETA=0.5h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 409/420] random LOO_multimodal seed=51
+[done 409/420] random    LOO_multimodal  seed=51 val_ade5=1.3176 TEST_ade5=1.3195 TEST_rmse5=3.8770 ep=80/80 (138.7s) ETA=0.4h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 410/420] temporal LOO_multimodal seed=51
+[done 410/420] temporal  LOO_multimodal  seed=51 val_ade5=1.6631 TEST_ade5=1.8172 TEST_rmse5=5.6067 ep=42/54 (89.2s) ETA=0.4h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.9s)
+[start 411/420] agent LOO_multimodal seed=51
+[done 411/420] agent     LOO_multimodal  seed=51 val_ade5=1.3400 TEST_ade5=1.3166 TEST_rmse5=3.8291 ep=68/80 (267.8s) ETA=0.3h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 412/420] random BL_lstm seed=51
+[done 412/420] random    BL_lstm         seed=51 val_ade5=1.8416 TEST_ade5=1.8541 TEST_rmse5=5.9294 ep=75/80 (96.7s) ETA=0.3h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 413/420] temporal BL_lstm seed=51
+[done 413/420] temporal  BL_lstm         seed=51 val_ade5=2.4741 TEST_ade5=2.3357 TEST_rmse5=6.9650 ep=8/20 (23.6s) ETA=0.3h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.7s)
+[start 414/420] agent BL_lstm seed=51
+[done 414/420] agent     BL_lstm         seed=51 val_ade5=1.8441 TEST_ade5=1.8544 TEST_rmse5=5.9661 ep=51/63 (151.8s) ETA=0.2h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.2s)
+[start 415/420] random BL_lstm_K6 seed=51
+[done 415/420] random    BL_lstm_K6      seed=51 val_ade5=0.7050 TEST_ade5=0.7063 TEST_rmse5=6.2933 ep=79/80 (98.7s) ETA=0.2h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 416/420] temporal BL_lstm_K6 seed=51
+[done 416/420] temporal  BL_lstm_K6      seed=51 val_ade5=0.9605 TEST_ade5=0.9311 TEST_rmse5=8.0543 ep=10/22 (26.2s) ETA=0.2h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.7s)
+[start 417/420] agent BL_lstm_K6 seed=51
+[done 417/420] agent     BL_lstm_K6      seed=51 val_ade5=0.6958 TEST_ade5=0.6978 TEST_rmse5=6.3819 ep=77/80 (194.0s) ETA=0.1h
+[split] random seed=51 target-nodes train/val/test = 140124/29841/30468 (2.4s)
+[start 418/420] random F_canon seed=51
+[done 418/420] random    F_canon         seed=51 val_ade5=0.6279 TEST_ade5=0.6251 TEST_rmse5=4.6408 ep=80/80 (128.2s) ETA=0.1h
+[split] temporal seed=51 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 419/420] temporal F_canon seed=51
+[done 419/420] temporal  F_canon         seed=51 val_ade5=0.6561 TEST_ade5=0.6705 TEST_rmse5=5.2579 ep=73/80 (122.3s) ETA=0.0h
+[split] agent seed=51 target-nodes train/val/test = 140157/29538/30738 (3.8s)
+[start 420/420] agent F_canon seed=51
+[done 420/420] agent     F_canon         seed=51 val_ade5=0.6011 TEST_ade5=0.5932 TEST_rmse5=4.5137 ep=80/80 (249.7s) ETA=0.0h
+[v3] STAGE DONE -> e:\GNN-Car\results_v3_core.jsonl  failures=0

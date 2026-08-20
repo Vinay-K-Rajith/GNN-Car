@@ -1,0 +1,17 @@
+[v2] device=cuda shard=0/3 protocols=['random', 'temporal', 'agent'] configs=11 seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[v2] scenes=1880
+[v2] this shard runs 110 jobs, wall-clock cap 8.5h
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (1.0s)
+[start 1/110] random B0_baseline seed=42
+[done 1/110] random    B0_baseline     seed=42 val_ade5=1.3866 TEST_ade5=1.3862 TEST_rmse5=4.1360 ep=78/80 (327.4s)
+[start 2/110] random E1_attn seed=42
+[done 2/110] random    E1_attn         seed=42 val_ade5=1.4295 TEST_ade5=1.4296 TEST_rmse5=4.2208 ep=76/80 (299.1s)
+[start 3/110] random E2_gatv2 seed=42
+[done 3/110] random    E2_gatv2        seed=42 val_ade5=1.3459 TEST_ade5=1.3455 TEST_rmse5=3.9680 ep=79/80 (-28522.6s)
+[start 4/110] random E3_clifford seed=42
+[done 4/110] random    E3_clifford     seed=42 val_ade5=1.3584 TEST_ade5=1.3570 TEST_rmse5=3.8840 ep=75/80 (351.8s)
+[start 5/110] random E4_integrate seed=42
+[done 5/110] random    E4_integrate    seed=42 val_ade5=1.8371 TEST_ade5=1.8258 TEST_rmse5=5.3057 ep=8/20 (88.5s)
+[start 6/110] random E5_multimodal seed=42
+[done 6/110] random    E5_multimodal   seed=42 val_ade5=0.7029 TEST_ade5=0.6998 TEST_rmse5=5.0599 ep=15/27 (120.6s)
+[start 7/110] random F_full seed=42

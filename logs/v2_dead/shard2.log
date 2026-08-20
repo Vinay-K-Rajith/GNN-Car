@@ -1,0 +1,5 @@
+[v2] device=cuda shard=2/3 protocols=['random', 'temporal', 'agent'] configs=11 seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[v2] scenes=1880
+[v2] this shard runs 110 jobs, wall-clock cap 8.5h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (2.0s)
+[start 1/110] agent B0_baseline seed=42

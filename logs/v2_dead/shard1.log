@@ -1,0 +1,59 @@
+[v2] device=cuda shard=1/3 protocols=['random', 'temporal', 'agent'] configs=11 seeds=[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+[v2] scenes=1880
+[v2] this shard runs 110 jobs, wall-clock cap 8.5h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (1.0s)
+[start 1/110] temporal B0_baseline seed=42
+[done 1/110] temporal  B0_baseline     seed=42 val_ade5=1.6111 TEST_ade5=1.6365 TEST_rmse5=5.1599 ep=48/60 (250.8s)
+[start 2/110] temporal E1_attn seed=42
+[done 2/110] temporal  E1_attn         seed=42 val_ade5=1.6239 TEST_ade5=1.7525 TEST_rmse5=5.4368 ep=69/80 (286.5s)
+[start 3/110] temporal E2_gatv2 seed=42
+[done 3/110] temporal  E2_gatv2        seed=42 val_ade5=1.7348 TEST_ade5=1.7031 TEST_rmse5=5.0032 ep=18/30 (113.7s)
+[start 4/110] temporal E3_clifford seed=42
+[done 4/110] temporal  E3_clifford     seed=42 val_ade5=1.7042 TEST_ade5=1.8042 TEST_rmse5=5.6919 ep=43/55 (-28607.7s)
+[start 5/110] temporal E4_integrate seed=42
+[done 5/110] temporal  E4_integrate    seed=42 val_ade5=1.8859 TEST_ade5=1.8574 TEST_rmse5=5.4082 ep=14/26 (110.5s)
+[start 6/110] temporal E5_multimodal seed=42
+[done 6/110] temporal  E5_multimodal   seed=42 val_ade5=0.7553 TEST_ade5=0.7564 TEST_rmse5=5.5761 ep=19/31 (134.5s)
+[start 7/110] temporal F_full seed=42
+[done 7/110] temporal  F_full          seed=42 val_ade5=0.6785 TEST_ade5=0.6777 TEST_rmse5=5.4034 ep=80/80 (344.7s)
+[start 8/110] temporal LOO_attn seed=42
+[done 8/110] temporal  LOO_attn        seed=42 val_ade5=0.7012 TEST_ade5=0.7186 TEST_rmse5=5.2430 ep=79/80 (265.8s)
+[start 9/110] temporal LOO_gatv2 seed=42
+[done 9/110] temporal  LOO_gatv2       seed=42 val_ade5=0.7038 TEST_ade5=0.6886 TEST_rmse5=5.2671 ep=39/51 (80.3s)
+[start 10/110] temporal LOO_clifford seed=42
+[done 10/110] temporal  LOO_clifford    seed=42 val_ade5=0.7057 TEST_ade5=0.6921 TEST_rmse5=5.4412 ep=31/43 (63.0s)
+[start 11/110] temporal LOO_multimodal seed=42
+[done 11/110] temporal  LOO_multimodal  seed=42 val_ade5=1.7180 TEST_ade5=1.7389 TEST_rmse5=5.0259 ep=14/26 (42.1s)
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (0.8s)
+[start 12/110] temporal B0_baseline seed=43
+[done 12/110] temporal  B0_baseline     seed=43 val_ade5=1.6578 TEST_ade5=1.7031 TEST_rmse5=5.4352 ep=39/51 (64.1s)
+[start 13/110] temporal E1_attn seed=43
+[done 13/110] temporal  E1_attn         seed=43 val_ade5=1.7508 TEST_ade5=1.7322 TEST_rmse5=5.1457 ep=26/38 (53.6s)
+[start 14/110] temporal E2_gatv2 seed=43
+[done 14/110] temporal  E2_gatv2        seed=43 val_ade5=1.6258 TEST_ade5=1.7321 TEST_rmse5=5.2695 ep=57/69 (100.0s)
+[start 15/110] temporal E3_clifford seed=43
+[done 15/110] temporal  E3_clifford     seed=43 val_ade5=1.6404 TEST_ade5=1.7284 TEST_rmse5=5.2757 ep=42/54 (87.0s)
+[start 16/110] temporal E4_integrate seed=43
+[done 16/110] temporal  E4_integrate    seed=43 val_ade5=1.9962 TEST_ade5=1.9448 TEST_rmse5=5.5959 ep=5/17 (27.8s)
+[start 17/110] temporal E5_multimodal seed=43
+[done 17/110] temporal  E5_multimodal   seed=43 val_ade5=0.7280 TEST_ade5=0.7390 TEST_rmse5=5.6161 ep=13/25 (41.0s)
+[start 18/110] temporal F_full seed=43
+[done 18/110] temporal  F_full          seed=43 val_ade5=0.6905 TEST_ade5=0.6865 TEST_rmse5=5.6659 ep=48/60 (97.6s)
+[start 19/110] temporal LOO_attn seed=43
+[done 19/110] temporal  LOO_attn        seed=43 val_ade5=0.7334 TEST_ade5=0.7238 TEST_rmse5=5.6397 ep=36/48 (71.8s)
+[start 20/110] temporal LOO_gatv2 seed=43
+[done 20/110] temporal  LOO_gatv2       seed=43 val_ade5=0.6482 TEST_ade5=0.6548 TEST_rmse5=5.4615 ep=74/80 (125.5s)
+[start 21/110] temporal LOO_clifford seed=43
+[done 21/110] temporal  LOO_clifford    seed=43 val_ade5=0.6602 TEST_ade5=0.6669 TEST_rmse5=5.3718 ep=77/80 (117.5s)
+[start 22/110] temporal LOO_multimodal seed=43
+[done 22/110] temporal  LOO_multimodal  seed=43 val_ade5=1.6192 TEST_ade5=1.7191 TEST_rmse5=5.1276 ep=46/58 (93.8s)
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (0.8s)
+[start 23/110] temporal B0_baseline seed=44
+[done 23/110] temporal  B0_baseline     seed=44 val_ade5=1.6441 TEST_ade5=1.6983 TEST_rmse5=5.2951 ep=45/57 (72.6s)
+[start 24/110] temporal E1_attn seed=44
+[done 24/110] temporal  E1_attn         seed=44 val_ade5=1.6762 TEST_ade5=1.7209 TEST_rmse5=5.2752 ep=50/62 (86.1s)
+[start 25/110] temporal E2_gatv2 seed=44
+[done 25/110] temporal  E2_gatv2        seed=44 val_ade5=1.5891 TEST_ade5=1.9026 TEST_rmse5=5.8626 ep=80/80 (116.6s)
+[start 26/110] temporal E3_clifford seed=44
+[done 26/110] temporal  E3_clifford     seed=44 val_ade5=1.6650 TEST_ade5=1.6891 TEST_rmse5=5.1125 ep=28/40 (64.8s)
+[start 27/110] temporal E4_integrate seed=44

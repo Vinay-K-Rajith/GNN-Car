@@ -1,0 +1,4347 @@
+﻿[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.41e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.37e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.38e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.19e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.40e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN
+[verify] device=cuda  data=e:\GNN-Car\scenes_r50.pt  node_budget=6144
+
+SE(2) equivariance
+  [PASS] F_canon is SE(2)-equivariant  max|err|=1.39e-05 vs |pred|=1.02e+00
+  [PASS] F_full is NOT equivariant (control)  max|err|=1.37e+00
+  [PASS] stopped-target fraction is small  2.15% of targets
+
+masking
+  [PASS] agent-protocol test mask is a strict subset  30087 targets of 200407 nodes
+  [PASS] agent partitions are non-empty  [139841, 30505, 30087]
+
+batch composition invariance
+  [PASS] prediction independent of batch composition  max|diff|=5.20e-05
+
+VRAM headroom at the configured node budget
+  [PASS] every batch respects the node budget  largest batch = 6144 nodes
+  [PASS] peak VRAM leaves >2x headroom  peak_reserved=5.12 GiB of 22.61 GiB free
+       peak_alloc=3.33 GiB  batches/epoch=33
+
+split integrity
+  [PASS] temporal train/val share no frame  0 shared
+  [PASS] temporal train/test share no frame  0 shared
+  [PASS] temporal val/test share no frame  0 shared
+  [PASS] random protocol IS leaky (control)  100.0% of val frames also appear in train
+
+[verify] 12 passed, 0 failed
+[verify] gate OPEN

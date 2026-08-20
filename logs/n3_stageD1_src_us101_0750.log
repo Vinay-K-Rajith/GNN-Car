@@ -1,0 +1,51 @@
+﻿[v3] tag=ckpt_seg_us101_0750 device=cuda protocols=['random', 'temporal', 'agent'] configs=2 seeds=[42, 43, 44]
+[v3] node_budget=6144 (~3.28 GiB peak alloc, measured)
+[v3] jobs total=18 already-done=0 to-run=18
+[v3] VRAM free=22.71 GiB of 23.99 GiB
+[v3] scenes=1880
+[split] random seed=42 target-nodes train/val/test = 140508/29716/30209 (2.3s)
+[start 1/18] random F_full seed=42
+[done 1/18] random    F_full          seed=42 val_ade5=0.6131 TEST_ade5=0.6134 TEST_rmse5=4.4450 ep=76/80 (142.1s) ETA=0.7h
+[split] temporal seed=42 target-nodes train/val/test = 132335/32099/31708 (2.3s)
+[start 2/18] temporal F_full seed=42
+[done 2/18] temporal  F_full          seed=42 val_ade5=0.6660 TEST_ade5=0.6793 TEST_rmse5=5.3887 ep=79/80 (135.1s) ETA=0.6h
+[split] agent seed=42 target-nodes train/val/test = 139841/30505/30087 (4.4s)
+[start 3/18] agent F_full seed=42
+[done 3/18] agent     F_full          seed=42 val_ade5=0.5869 TEST_ade5=0.5821 TEST_rmse5=4.3346 ep=79/80 (272.2s) ETA=0.8h
+[start 4/18] random BL_lstm seed=42
+[done 4/18] random    BL_lstm         seed=42 val_ade5=1.8447 TEST_ade5=1.8627 TEST_rmse5=5.9562 ep=79/80 (98.3s) ETA=0.6h
+[start 5/18] temporal BL_lstm seed=42
+[done 5/18] temporal  BL_lstm         seed=42 val_ade5=2.6025 TEST_ade5=2.6136 TEST_rmse5=7.6817 ep=10/22 (26.0s) ETA=0.5h
+[start 6/18] agent BL_lstm seed=42
+[done 6/18] agent     BL_lstm         seed=42 val_ade5=1.8274 TEST_ade5=1.8199 TEST_rmse5=5.8923 ep=62/74 (179.1s) ETA=0.5h
+[split] random seed=43 target-nodes train/val/test = 139494/30348/30591 (2.7s)
+[start 7/18] random F_full seed=43
+[done 7/18] random    F_full          seed=43 val_ade5=0.5848 TEST_ade5=0.5893 TEST_rmse5=4.2207 ep=79/80 (140.3s) ETA=0.4h
+[split] temporal seed=43 target-nodes train/val/test = 132335/32099/31708 (2.2s)
+[start 8/18] temporal F_full seed=43
+[done 8/18] temporal  F_full          seed=43 val_ade5=0.6693 TEST_ade5=0.6595 TEST_rmse5=5.0317 ep=57/69 (116.7s) ETA=0.4h
+[split] agent seed=43 target-nodes train/val/test = 139622/30166/30645 (4.0s)
+[start 9/18] agent F_full seed=43
+[done 9/18] agent     F_full          seed=43 val_ade5=0.5805 TEST_ade5=0.5764 TEST_rmse5=4.3611 ep=79/80 (271.5s) ETA=0.4h
+[start 10/18] random BL_lstm seed=43
+[done 10/18] random    BL_lstm         seed=43 val_ade5=1.8461 TEST_ade5=1.8536 TEST_rmse5=5.9542 ep=76/80 (96.4s) ETA=0.3h
+[start 11/18] temporal BL_lstm seed=43
+[done 11/18] temporal  BL_lstm         seed=43 val_ade5=2.4923 TEST_ade5=2.3724 TEST_rmse5=6.9470 ep=6/18 (21.3s) ETA=0.3h
+[start 12/18] agent BL_lstm seed=43
+[done 12/18] agent     BL_lstm         seed=43 val_ade5=1.8479 TEST_ade5=1.8500 TEST_rmse5=5.9504 ep=47/59 (142.5s) ETA=0.2h
+[split] random seed=44 target-nodes train/val/test = 140625/29651/30157 (2.8s)
+[start 13/18] random F_full seed=44
+[done 13/18] random    F_full          seed=44 val_ade5=0.6240 TEST_ade5=0.6194 TEST_rmse5=4.3905 ep=78/80 (143.2s) ETA=0.2h
+[split] temporal seed=44 target-nodes train/val/test = 132335/32099/31708 (2.4s)
+[start 14/18] temporal F_full seed=44
+[done 14/18] temporal  F_full          seed=44 val_ade5=0.6943 TEST_ade5=0.7162 TEST_rmse5=5.3343 ep=51/63 (106.5s) ETA=0.2h
+[split] agent seed=44 target-nodes train/val/test = 139639/30024/30770 (4.6s)
+[start 15/18] agent F_full seed=44
+[done 15/18] agent     F_full          seed=44 val_ade5=0.5722 TEST_ade5=0.6060 TEST_rmse5=4.6932 ep=75/80 (271.8s) ETA=0.1h
+[start 16/18] random BL_lstm seed=44
+[done 16/18] random    BL_lstm         seed=44 val_ade5=1.8324 TEST_ade5=1.8349 TEST_rmse5=5.8818 ep=75/80 (98.2s) ETA=0.1h
+[start 17/18] temporal BL_lstm seed=44
+[done 17/18] temporal  BL_lstm         seed=44 val_ade5=2.2821 TEST_ade5=2.5415 TEST_rmse5=8.3943 ep=37/49 (57.3s) ETA=0.0h
+[start 18/18] agent BL_lstm seed=44
+[done 18/18] agent     BL_lstm         seed=44 val_ade5=1.8520 TEST_ade5=1.8564 TEST_rmse5=5.9429 ep=55/67 (161.1s) ETA=0.0h
+[v3] STAGE DONE -> e:\GNN-Car\results_v3_ckptsrc_us101_0750.jsonl  failures=0

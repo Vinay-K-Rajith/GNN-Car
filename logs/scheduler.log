@@ -1,0 +1,36 @@
+﻿[2026-08-12 12:28:51] ================ scheduler starting ================
+[2026-08-12 12:28:52] node budget = 6144 nodes/batch
+[2026-08-12 12:28:52] START stage0_verify : pre-flight correctness gate
+[2026-08-12 12:29:09] ERROR stage0_verify exit=-1073740791 after 0.3 min - see e:\GNN-Car\logs\stage0_verify.log
+[2026-08-12 12:29:09] ABORT: gate failed, nothing launched.
+[2026-08-12 12:30:26] ================ scheduler starting ================
+[2026-08-12 12:30:26] node budget = 6144 nodes/batch
+[2026-08-12 12:30:26] START stage0_verify : pre-flight correctness gate
+[2026-08-12 12:30:43] ERROR stage0_verify exit=-1073740791 after 0.3 min - see e:\GNN-Car\logs\stage0_verify.log
+[2026-08-12 12:30:43] ABORT: gate failed, nothing launched.
+[2026-08-12 12:33:28] ================ scheduler starting ================
+[2026-08-12 12:33:28] node budget = 6144 nodes/batch
+[2026-08-12 12:33:28] START stage0_verify : pre-flight correctness gate
+[2026-08-12 12:33:44] OK    stage0_verify in 0.3 min (sentinel found; exit=-1073740791 ignored)
+[2026-08-12 12:33:44] START stage1_core : core matrix: 3 protocols x 14 configs x 10 seeds (raw kinematics)
+[2026-08-12 12:33:47] ERROR stage1_core after 0.1 min - sentinel '42 43 44 45 46 47 48 49 50 51' never printed, exit=2 - see e:\GNN-Car\logs\+
+[2026-08-12 12:33:47] START stage2_preprocess_sg : preprocess with Savitzky-Golay differentiation
+[2026-08-12 12:34:55] OK    stage2_preprocess_sg in 1.1 min (sentinel found; exit=0 ignored)
+[2026-08-12 12:34:55] START stage3_sg : D7 sensitivity: 3 protocols x 5 configs x 5 seeds (SG kinematics)
+[2026-08-12 12:34:59] ERROR stage3_sg after 0.1 min - sentinel '42 43 44 45 46' never printed, exit=2 - see e:\GNN-Car\logs\+
+[2026-08-12 12:34:59] START stage4_aggregate : aggregate into RESULTS_V3.md
+[2026-08-12 12:34:59] ERROR stage4_aggregate after 0 min - sentinel '-> written to' never printed, exit=2 - see e:\GNN-Car\logs\stage4_aggregate.log
+[2026-08-12 12:34:59] ================ scheduler finished ================
+[2026-08-12 12:37:47] ================ scheduler starting ================
+[2026-08-12 12:37:47] node budget = 6144 nodes/batch
+[2026-08-12 12:37:47] START stage0_verify : pre-flight correctness gate
+[2026-08-12 12:38:03] OK    stage0_verify in 0.3 min (sentinel found; exit=-1073740791 ignored)
+[2026-08-12 12:38:03] START stage1_core : core matrix: 3 protocols x 14 configs x 10 seeds (raw kinematics)
+[2026-08-13 04:47:44] OK    stage1_core in 969.7 min (sentinel found; exit=-1073740791 ignored)
+[2026-08-13 04:47:44] START stage2_preprocess_sg : preprocess with Savitzky-Golay differentiation
+[2026-08-13 04:48:02] OK    stage2_preprocess_sg in 0.3 min (sentinel found; exit=0 ignored)
+[2026-08-13 04:48:02] START stage3_sg : D7 sensitivity: 3 protocols x 5 configs x 5 seeds (SG kinematics)
+[2026-08-13 08:07:52] OK    stage3_sg in 199.8 min (sentinel found; exit=-1073740791 ignored)
+[2026-08-13 08:07:52] START stage4_aggregate : aggregate into RESULTS_V3.md
+[2026-08-13 08:07:53] OK    stage4_aggregate in 0 min (sentinel found; exit=0 ignored)
+[2026-08-13 08:07:53] ================ scheduler finished ================

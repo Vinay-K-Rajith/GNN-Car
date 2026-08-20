@@ -1,0 +1,6 @@
+﻿[parse] reading e:\GNN-Car\ngsim_raw\xy-trajectories\us101\trajectories-0820am-0835am.txt (kin=sg) ...
+[parse] rows=1,513,559 vehicles=1,915 frames=9,948
+[parse] |a| p50=0.329 p99=3.554 clipped=0.25%  (the clip rate is the D7 evidence)
+[build] candidate anchors=1,974
+[build] valid scenes=1,968  in 11.2s
+[build] saved -> e:\GNN-Car\scenes_us101_0820_sg.pt (399.6 MB)

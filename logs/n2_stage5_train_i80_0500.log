@@ -1,0 +1,87 @@
+﻿[v3] tag=seg_i80_0500 device=cuda protocols=['random', 'temporal', 'agent'] configs=4 seeds=[42, 43, 44]
+[v3] node_budget=6144 (~3.28 GiB peak alloc, measured)
+[v3] jobs total=36 already-done=0 to-run=36
+[v3] VRAM free=22.71 GiB of 23.99 GiB
+[v3] scenes=1930
+[split] random seed=42 target-nodes train/val/test = 194304/42494/43421 (3.4s)
+[start 1/36] random F_full seed=42
+[done 1/36] random    F_full          seed=42 val_ade5=0.5349 TEST_ade5=0.5265 TEST_rmse5=4.2628 ep=77/80 (190.5s) ETA=1.9h
+[split] temporal seed=42 target-nodes train/val/test = 183757/59981/30210 (3.0s)
+[start 2/36] temporal F_full seed=42
+[done 2/36] temporal  F_full          seed=42 val_ade5=0.4389 TEST_ade5=0.5214 TEST_rmse5=4.3159 ep=73/80 (189.1s) ETA=1.8h
+[split] agent seed=42 target-nodes train/val/test = 195006/43639/41574 (5.5s)
+[start 3/36] agent F_full seed=42
+[done 3/36] agent     F_full          seed=42 val_ade5=0.5206 TEST_ade5=0.5278 TEST_rmse5=4.6222 ep=74/80 (374.0s) ETA=2.3h
+[start 4/36] random F_canon seed=42
+[done 4/36] random    F_canon         seed=42 val_ade5=0.5505 TEST_ade5=0.5437 TEST_rmse5=4.4667 ep=76/80 (173.1s) ETA=2.1h
+[start 5/36] temporal F_canon seed=42
+[done 5/36] temporal  F_canon         seed=42 val_ade5=0.4710 TEST_ade5=0.5654 TEST_rmse5=4.4069 ep=48/60 (129.3s) ETA=1.8h
+[start 6/36] agent F_canon seed=42
+[done 6/36] agent     F_canon         seed=42 val_ade5=0.5327 TEST_ade5=0.5451 TEST_rmse5=4.4678 ep=77/80 (344.3s) ETA=2.0h
+[start 7/36] random LOO_clifford seed=42
+[done 7/36] random    LOO_clifford    seed=42 val_ade5=0.5289 TEST_ade5=0.5226 TEST_rmse5=4.2185 ep=75/80 (172.0s) ETA=1.8h
+[start 8/36] temporal LOO_clifford seed=42
+[done 8/36] temporal  LOO_clifford    seed=42 val_ade5=0.4176 TEST_ade5=0.5041 TEST_rmse5=4.0513 ep=79/80 (171.1s) ETA=1.7h
+[start 9/36] agent LOO_clifford seed=42
+[done 9/36] agent     LOO_clifford    seed=42 val_ade5=0.5129 TEST_ade5=0.5176 TEST_rmse5=4.2737 ep=79/80 (341.8s) ETA=1.7h
+[start 10/36] random BL_lstm seed=42
+[done 10/36] random    BL_lstm         seed=42 val_ade5=1.6384 TEST_ade5=1.6268 TEST_rmse5=5.4085 ep=77/80 (131.7s) ETA=1.6h
+[start 11/36] temporal BL_lstm seed=42
+[done 11/36] temporal  BL_lstm         seed=42 val_ade5=1.4401 TEST_ade5=1.6132 TEST_rmse5=5.0424 ep=15/27 (44.6s) ETA=1.4h
+[start 12/36] agent BL_lstm seed=42
+[done 12/36] agent     BL_lstm         seed=42 val_ade5=1.6157 TEST_ade5=1.6130 TEST_rmse5=5.3438 ep=57/69 (228.7s) ETA=1.4h
+[split] random seed=43 target-nodes train/val/test = 198036/39713/42470 (3.6s)
+[start 13/36] random F_full seed=43
+[done 13/36] random    F_full          seed=43 val_ade5=0.5353 TEST_ade5=0.5278 TEST_rmse5=4.2347 ep=78/80 (192.2s) ETA=1.3h
+[split] temporal seed=43 target-nodes train/val/test = 183757/59981/30210 (3.1s)
+[start 14/36] temporal F_full seed=43
+[done 14/36] temporal  F_full          seed=43 val_ade5=0.4292 TEST_ade5=0.5079 TEST_rmse5=4.0222 ep=76/80 (188.6s) ETA=1.3h
+[split] agent seed=43 target-nodes train/val/test = 195512/43924/40783 (5.7s)
+[start 15/36] agent F_full seed=43
+[done 15/36] agent     F_full          seed=43 val_ade5=0.5031 TEST_ade5=0.5236 TEST_rmse5=4.2683 ep=78/80 (373.4s) ETA=1.3h
+[start 16/36] random F_canon seed=43
+[done 16/36] random    F_canon         seed=43 val_ade5=0.5555 TEST_ade5=0.5502 TEST_rmse5=4.5632 ep=76/80 (174.7s) ETA=1.2h
+[start 17/36] temporal F_canon seed=43
+[done 17/36] temporal  F_canon         seed=43 val_ade5=0.5081 TEST_ade5=0.6120 TEST_rmse5=4.2052 ep=77/80 (171.8s) ETA=1.1h
+[start 18/36] agent F_canon seed=43
+[done 18/36] agent     F_canon         seed=43 val_ade5=0.5680 TEST_ade5=0.5929 TEST_rmse5=4.5389 ep=78/80 (343.9s) ETA=1.1h
+[start 19/36] random LOO_clifford seed=43
+[done 19/36] random    LOO_clifford    seed=43 val_ade5=0.5289 TEST_ade5=0.5240 TEST_rmse5=4.2703 ep=78/80 (173.4s) ETA=1.0h
+[start 20/36] temporal LOO_clifford seed=43
+[done 20/36] temporal  LOO_clifford    seed=43 val_ade5=0.4214 TEST_ade5=0.5064 TEST_rmse5=4.1119 ep=78/80 (170.7s) ETA=1.0h
+[start 21/36] agent LOO_clifford seed=43
+[done 21/36] agent     LOO_clifford    seed=43 val_ade5=0.5060 TEST_ade5=0.5276 TEST_rmse5=4.3918 ep=79/80 (340.7s) ETA=0.9h
+[start 22/36] random BL_lstm seed=43
+[done 22/36] random    BL_lstm         seed=43 val_ade5=1.6689 TEST_ade5=1.6645 TEST_rmse5=5.4928 ep=57/69 (114.9s) ETA=0.8h
+[start 23/36] temporal BL_lstm seed=43
+[done 23/36] temporal  BL_lstm         seed=43 val_ade5=1.4687 TEST_ade5=1.5639 TEST_rmse5=4.9893 ep=16/28 (46.1s) ETA=0.8h
+[start 24/36] agent BL_lstm seed=43
+[done 24/36] agent     BL_lstm         seed=43 val_ade5=1.6296 TEST_ade5=1.6720 TEST_rmse5=5.4874 ep=42/54 (179.4s) ETA=0.7h
+[split] random seed=44 target-nodes train/val/test = 195374/41993/42852 (3.9s)
+[start 25/36] random F_full seed=44
+[done 25/36] random    F_full          seed=44 val_ade5=0.5309 TEST_ade5=0.5262 TEST_rmse5=4.4133 ep=77/80 (190.8s) ETA=0.6h
+[split] temporal seed=44 target-nodes train/val/test = 183757/59981/30210 (3.2s)
+[start 26/36] temporal F_full seed=44
+[done 26/36] temporal  F_full          seed=44 val_ade5=0.4409 TEST_ade5=0.5213 TEST_rmse5=4.1851 ep=61/73 (172.4s) ETA=0.6h
+[split] agent seed=44 target-nodes train/val/test = 193911/43790/42518 (6.1s)
+[start 27/36] agent F_full seed=44
+[done 27/36] agent     F_full          seed=44 val_ade5=0.5280 TEST_ade5=0.5425 TEST_rmse5=4.4709 ep=80/80 (374.3s) ETA=0.5h
+[start 28/36] random F_canon seed=44
+[done 28/36] random    F_canon         seed=44 val_ade5=0.5907 TEST_ade5=0.5844 TEST_rmse5=4.7400 ep=77/80 (174.2s) ETA=0.5h
+[start 29/36] temporal F_canon seed=44
+[done 29/36] temporal  F_canon         seed=44 val_ade5=0.4385 TEST_ade5=0.5243 TEST_rmse5=4.2657 ep=68/80 (171.9s) ETA=0.4h
+[start 30/36] agent F_canon seed=44
+[done 30/36] agent     F_canon         seed=44 val_ade5=0.5377 TEST_ade5=0.5539 TEST_rmse5=4.5652 ep=75/80 (344.0s) ETA=0.4h
+[start 31/36] random LOO_clifford seed=44
+[done 31/36] random    LOO_clifford    seed=44 val_ade5=0.5294 TEST_ade5=0.5251 TEST_rmse5=4.3625 ep=78/80 (173.0s) ETA=0.3h
+[start 32/36] temporal LOO_clifford seed=44
+[done 32/36] temporal  LOO_clifford    seed=44 val_ade5=0.4390 TEST_ade5=0.5214 TEST_rmse5=4.2150 ep=46/58 (123.9s) ETA=0.2h
+[start 33/36] agent LOO_clifford seed=44
+[done 33/36] agent     LOO_clifford    seed=44 val_ade5=0.5193 TEST_ade5=0.5356 TEST_rmse5=4.4100 ep=80/80 (341.6s) ETA=0.2h
+[start 34/36] random BL_lstm seed=44
+[done 34/36] random    BL_lstm         seed=44 val_ade5=1.6379 TEST_ade5=1.6341 TEST_rmse5=5.4234 ep=68/80 (132.4s) ETA=0.1h
+[start 35/36] temporal BL_lstm seed=44
+[done 35/36] temporal  BL_lstm         seed=44 val_ade5=1.4860 TEST_ade5=1.5601 TEST_rmse5=5.0120 ep=23/35 (57.5s) ETA=0.1h
+[start 36/36] agent BL_lstm seed=44
+[done 36/36] agent     BL_lstm         seed=44 val_ade5=1.6337 TEST_ade5=1.6642 TEST_rmse5=5.5107 ep=51/63 (209.2s) ETA=0.0h
+[v3] STAGE DONE -> e:\GNN-Car\results_v3_seg_i80_0500.jsonl  failures=0

@@ -1,0 +1,233 @@
+[
+ {
+  "key": "luca2023overlap",
+  "arxiv": "2203.03208",
+  "title": "Trajectory Test-Train Overlap in Next-Location Prediction Datasets",
+  "authors": [
+   "Massimiliano Luca",
+   "Luca Pappalardo",
+   "Bruno Lepri",
+   "Gianni Barlacchi"
+  ],
+  "source": "doi",
+  "pdf": "luca2023overlap.pdf",
+  "verified": true
+ },
+ {
+  "key": "westny2025unified",
+  "arxiv": "2405.00604",
+  "title": "Toward Unified Practices in Trajectory Prediction Research on Bird's-Eye-View Datasets",
+  "authors": [
+   "Theodor Westny",
+   "Bj\u00f6rn Olofsson",
+   "Erik Frisk"
+  ],
+  "year": "2024",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "westny2025unified.pdf",
+  "verified": true
+ },
+ {
+  "key": "unitraj2024",
+  "arxiv": "2403.15098",
+  "title": "UniTraj: A Unified Framework for Scalable Vehicle Trajectory Prediction",
+  "authors": [
+   "Lan Feng",
+   "Mohammadhossein Bahari",
+   "Kaouther Messaoud Ben Amor",
+   "\u00c9loi Zablocki",
+   "Matthieu Cord",
+   "Alexandre Alahi"
+  ],
+  "year": "2024",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "unitraj2024.pdf",
+  "verified": true
+ },
+ {
+  "key": "albelali2025hidden",
+  "arxiv": "2512.06932",
+  "title": "Hidden Leaks in Time Series Forecasting: How Data Leakage Affects LSTM Evaluation Across Configurations and Validation Strategies",
+  "authors": [
+   "Salma Albelali",
+   "Moataz Ahmed"
+  ],
+  "year": "2025",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "albelali2025hidden.pdf",
+  "verified": true
+ },
+ {
+  "key": "tsfm2025leakage",
+  "arxiv": "2510.13654",
+  "title": "Rethinking Evaluation in the Era of Time Series Foundation Models: (Un)known Information Leakage Challenges",
+  "authors": [
+   "Marcel Meyer",
+   "Sascha Kaltenpoth",
+   "Kevin Zalipski",
+   "Oliver M\u00fcller"
+  ],
+  "year": "2025",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "tsfm2025leakage.pdf",
+  "verified": true
+ },
+ {
+  "key": "lanechange2025split",
+  "arxiv": "2512.24075",
+  "title": "Evolutionary Physics-Informed Temporal Fusion for Lane-Change Intention Prediction",
+  "authors": [
+   "Jiazhao Shi",
+   "Qiyang Xie",
+   "Ziyu Wang",
+   "Yichen Lin",
+   "Di Zhu",
+   "Chen Xie",
+   "Ziwei Wang",
+   "Haoyun Zhang",
+   "Enliang Li",
+   "Zetong Guan"
+  ],
+  "year": "2025",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "lanechange2025split.pdf",
+  "verified": true
+ },
+ {
+  "key": "xtrack2025",
+  "arxiv": "2511.00266",
+  "title": "X-TRACK: Physics-Aware xLSTM for Realistic Vehicle Trajectory Prediction",
+  "authors": [
+   "Aanchal Rajesh Chugh",
+   "Marion Neumeier",
+   "Sebastian Dorn"
+  ],
+  "year": "2025",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "xtrack2025.pdf",
+  "verified": true
+ },
+ {
+  "key": "deo2018convolutional",
+  "arxiv": "1805.06771",
+  "title": "Convolutional Social Pooling for Vehicle Trajectory Prediction",
+  "authors": [
+   "Nachiket Deo",
+   "Mohan M. Trivedi"
+  ],
+  "year": "2018",
+  "journal_ref": "The IEEE Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2018, pp. 1468-1476",
+  "doi": "",
+  "pdf": "deo2018convolutional.pdf",
+  "verified": true
+ },
+ {
+  "key": "deo2018maneuver",
+  "arxiv": "1805.05499",
+  "title": "Multi-Modal Trajectory Prediction of Surrounding Vehicles with Maneuver based LSTMs",
+  "authors": [
+   "Nachiket Deo",
+   "Mohan M. Trivedi"
+  ],
+  "year": "2018",
+  "journal_ref": "",
+  "doi": "10.1109/IVS.2018.8500493",
+  "pdf": "deo2018maneuver.pdf",
+  "verified": true
+ },
+ {
+  "key": "velickovic2018gat",
+  "arxiv": "1710.10903",
+  "title": "Graph Attention Networks",
+  "authors": [
+   "Petar Veli\u010dkovi\u0107",
+   "Guillem Cucurull",
+   "Arantxa Casanova",
+   "Adriana Romero",
+   "Pietro Li\u00f2",
+   "Yoshua Bengio"
+  ],
+  "year": "2017",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "velickovic2018gat.pdf",
+  "verified": true
+ },
+ {
+  "key": "brody2022gatv2",
+  "arxiv": "2105.14491",
+  "title": "How Attentive are Graph Attention Networks?",
+  "authors": [
+   "Shaked Brody",
+   "Uri Alon",
+   "Eran Yahav"
+  ],
+  "year": "2021",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "brody2022gatv2.pdf",
+  "verified": true
+ },
+ {
+  "key": "ruhe2023clifford",
+  "arxiv": "2305.11141",
+  "title": "Clifford Group Equivariant Neural Networks",
+  "authors": [
+   "David Ruhe",
+   "Johannes Brandstetter",
+   "Patrick Forr\u00e9"
+  ],
+  "year": "2023",
+  "journal_ref": "",
+  "doi": "",
+  "pdf": "ruhe2023clifford.pdf",
+  "verified": true
+ },
+ {
+  "key": "luca2023overlap",
+  "doi": "10.1007/s10994-023-06386-x",
+  "source": "doi",
+  "title": "Trajectory test-train overlap in next-location prediction datasets",
+  "journal": "Machine Learning",
+  "verified": true
+ },
+ {
+  "key": "coifman2017critical",
+  "doi": "10.1016/j.trb.2017.09.018",
+  "source": "doi",
+  "title": "A critical evaluation of the Next Generation Simulation (NGSIM) vehicle trajectory dataset",
+  "journal": "Transportation Research Part B: Methodological",
+  "verified": true
+ },
+ {
+  "key": "punzo2011assessment",
+  "doi": "10.1016/j.trc.2010.12.007",
+  "source": "doi",
+  "title": "On the assessment of vehicle trajectory data accuracy and application to the Next Generation SIMulation (NGSIM) program data",
+  "journal": "Transportation Research Part C: Emerging Technologies",
+  "verified": true
+ },
+ {
+  "key": "montanino2015trajectory",
+  "doi": "10.1016/j.trb.2015.06.010",
+  "source": "doi",
+  "title": "Trajectory data reconstruction and simulation-based validation against macroscopic traffic patterns",
+  "journal": "Transportation Research Part B: Methodological",
+  "verified": true
+ },
+ {
+  "key": "fhwa2006ngsim",
+  "arxiv": null,
+  "title": "Next Generation Simulation (NGSIM) Vehicle Trajectories and Supporting Data",
+  "doi": null,
+  "pdf": null,
+  "verified": false,
+  "note": "https://catalog.data.gov/dataset/next-generation-simulation-ngsim-vehicle-trajectories-and-supporting-data"
+ }
+]

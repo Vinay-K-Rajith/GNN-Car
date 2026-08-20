@@ -24,3 +24,15 @@ trajectories-*.txt
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Paper sources (not published)
+paper/
+*.tex
+*.bib
+
+# Large data/artifact blobs (exceed remote file/push limits)
+*.pt
+artefacts/
+ngsim_raw/
+ngsim_ppuu.tgz
+ngsim_all_raw.csv.partial80mb

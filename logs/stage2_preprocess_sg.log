@@ -1,0 +1,6 @@
+﻿[parse] reading e:\GNN-Car\trajectories-0750am-0805am.txt (kin=sg) ...
+[parse] rows=1,179,055 vehicles=2,169 frames=9,529
+[parse] |a| p50=0.591 p99=4.243 clipped=0.59%  (the clip rate is the D7 evidence)
+[build] candidate anchors=1,890
+[build] valid scenes=1,880  in 7.7s
+[build] saved -> e:\GNN-Car\scenes_r50_sg.pt (295.8 MB)

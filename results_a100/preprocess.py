@@ -99,7 +99,7 @@ def build(df, out_path, radius=PROX_RADIUS):
     for anchor in anchors:
         h_s, h_e = anchor - HISTORY_STEPS, anchor - 1
         f_s, f_e = anchor, anchor + FUTURE_STEPS - 1
-        feats, cpos, cvel, clane, tgts = [], [], [], [], []
+        feats, cpos, cvel, clane, tgts, vids = [], [], [], [], [], []
         for vid in present[anchor]:
             v = veh.get(vid)
             if v is None:
@@ -127,6 +127,7 @@ def build(df, out_path, radius=PROX_RADIUS):
             cvel.append(v['vxy'][j0 - 1])
             clane.append(int(v['lane'][j0 - 1]))
             tgts.append(rel.reshape(-1))
+            vids.append(int(vid))
         if len(feats) < 2:
             continue
         N = len(feats)
@@ -148,6 +149,8 @@ def build(df, out_path, radius=PROX_RADIUS):
         if not src:
             continue
         scenes.append(dict(
+            anchor=int(anchor),                           # anchor frame -> temporal split
+            vid=torch.tensor(vids, dtype=torch.long),     # per-node vehicle id -> agent-disjoint split
             x=torch.tensor(np.array(feats), dtype=torch.float32),
             edge_index=torch.tensor([src, dst], dtype=torch.long),
             edge_attr=torch.tensor(np.array(ea), dtype=torch.float32),
